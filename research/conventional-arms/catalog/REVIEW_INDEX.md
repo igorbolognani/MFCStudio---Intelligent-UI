@@ -1,64 +1,53 @@
-# Índice de revisão e dados do catálogo MFC
+# Base de evidências de células a combustível microbianas
 
-Este índice responde a três perguntas separadas: **qual artigo foi lido**, **qual decisão recebeu para as seis famílias convencionais F1–F6** e **quais braços/resultados numéricos estão de fato registrados**. O denominador continua congelado em 7.599 publicações.
+## Cobertura em 18 de dezembro de 2026
 
-## Estado atual após B18
+O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
 
-| Medida | Registros | O que conta |
-|---|---:|---|
-| Corpo recuperado | 1.599 / 7.599 (21,04%) | Corpo de artigo, não somente resumo ou página de acesso |
-| Identidade documental confirmada | 1.467 / 7.599 (19,31%) | Texto integral ligado à identidade da publicação |
-| Triagem individual | 487 / 7.599 (6,41%) | Artigos com uma decisão de revisão documentada |
-| Métodos completos lidos | 218 / 7.599 (2,87%) | Métodos em escopo integral, não apenas sinal automático |
-| Artigos com controle admitido em F1–F6 | 47 / 7.599 (0,62%) | Artigo com ao menos um braço correspondente a uma das seis famílias |
-| Revisões excluídas de F1–F6 | 144 | Decisão de escopo, não avaliação da qualidade do artigo |
-| Revisões pendentes | 18 | Falta localizar ou confirmar evidência para uma decisão |
-| Confirmações de controles existentes | 11 | Reconferências dentro dos 47 artigos admitidos; não aumentam o total |
+| Etapa | Antes | Ganho | Total | Cobertura | Até 3.800 |
+|---|---:|---:|---:|---:|---:|
+| Texto recuperado | 1.599 | +42 | 1.641 | 21,59% | 2.159 |
+| Identidade do texto confirmada | 1.467 | +75 | 1.542 | 20,29% | 2.258 |
+| Triagem individual | 487 | +85 | 572 | 7,53% | 3.228 |
+| Métodos lidos por inteiro | 218 | +14 | 232 | 3,05% | 3.568 |
+| Artigo com controle F1–F6 | 47 | +1 | 48 | 0,63% | 3.752 |
 
-Para superar 50% em cada etapa, são necessários 3.800 registros. A checagem atualizada fica em [coverage.json](coverage.json); o detalhamento de cada publicação fica nas tabelas abaixo.
+Mais da metade equivale a 3.800 artigos. Essa referência permite acompanhar a cobertura. A admissão depende da configuração experimental encontrada, e o catálogo pode conter menos de 3.800 estudos elegíveis.
 
-## Listas por artigo
+Entre os **48 artigos admitidos**, 47 têm identidade do texto confirmada, 40 têm leitura completa dos métodos registrada e 42 têm valores individuais associados a um controle. Ao exigir simultaneamente essas verificações e retirar os valores com alertas de qualidade, de independência ou de denominador, restam **45 relatos de 32 artigos para revisão comparativa**. Nenhum foi liberado automaticamente para calibrar o modelo.
 
-| Arquivo | Linhas de artigos | Como ler |
-|---|---:|---|
-| [Aprovados F1–F6](approved-F1-F6.psv) | 47 | Família, estado do texto, leituras e quantidade de braços/dados numéricos vinculados por registro |
-| [Excluídos de F1–F6](excluded-F1-F6.psv) | 144 | Família examinada, localizador de método/resultado e motivo específico da exclusão |
-| [Pendentes](pending-F1-F6.psv) | 18 | Evidência que falta para resolver a compatibilidade ou atribuição do resultado |
+## O que se pode consultar
 
-“Excluído” significa apenas que nenhum controle do artigo foi admitido nas seis montagens iniciais. As listas conservam estudos MFC com outra alimentação, outras geometrias, eletrodos, membranas ou aceitadores; também incluem MEC/MES, revisões e casos em que o braço e o resultado não puderam ser ligados com segurança. O motivo e o localizador permanecem por artigo. “Pendente” significa que a decisão ainda não foi fechada.
+* Os [48 artigos com controles](approved-F1-F6.psv) cobrem 52 vínculos entre artigo e família. Há 7 em F1, 9 em F2, 11 em F3, 15 em F4, 5 em F5 e 5 em F6. Um artigo pode testar mais de uma configuração.
+* As [226 exclusões](excluded-F1-F6.psv) e [22 pendências](pending-F1-F6.psv) detalham decisões individuais do registro atual. A base completa integra também as triagens anteriores. Há 63 publicações com pendência explícita no histórico consolidado. A decisão de escopo vale para as seis montagens de referência.
+* Os [68 relatos numéricos ligados a braços experimentais](registered-observations.psv) incluem 67 vinculados a controles e um protocolo auxiliar. Sete estão retidos. O campo `arm_family` identifica o experimento. O campo `families` descreve o artigo inteiro e pode ter mais de uma família, como ocorre em 13 linhas.
+* Os [258 relatos complementares](context-observations.psv) conservam a condição, a unidade, a fonte e o local exato. Incluem 79 retidos, além de resultados úteis para comparar variantes dentro do mesmo artigo. Essas linhas também abrangem situações em que a fase ou a função de controle ainda é desconhecida.
+* Os 326 relatos vêm de 60 publicações. Há valores calculados pelos autores, formas alternativas de expressar uma mesma medição e estimativas com populações sobrepostas. Três curvas existentes ficam separadas. Elas têm 75 pontos, dos quais 47 permanecem em quarentena por inconsistências na carga e na duração.
+* Os [alertas editoriais](editorial-alerts.psv) associam cinco retratações a suas fontes. Os artigos e os quatro avisos presentes no catálogo ficam fora da seleção e das filas ativas. Esta conferência foi dirigida aos títulos que sinalizavam retratação.
 
-## Braços registrados e medições encontradas
+## Como interpretar os números
 
-| Registro | Contagem atual | Conteúdo |
-|---|---:|---|
-| Linhas de braços experimentais | 98 | Configurações de braços nas tabelas de levantamento, métodos, expansão externa e catálogo; uma linha é um braço, não um artigo |
-| Observações numéricas registradas | 65 | Medições publicadas com unidade, fase, condição, carga, localizador, estado e nota |
-| Observações ligadas a artigos admitidos F1–F6 | 64 | Incluem resultados de braços convencionais e de braços alternativos dentro do mesmo artigo |
-| Braços na expansão de stacks alternativas | 17 em 13 artigos | Os 13 artigos já pertencem aos 47 admitidos; esta expansão não acrescenta aprovações |
-| Valores contextuais do artigo B18 fora de F1–F6 | 18 | Resultados de respiração anódica/incrustação, preservados em uma tabela separada |
+No [controle de Pt/C](https://doi.org/10.3389/fchem.2023.1273161), a Tabela 1 da seção 3.7 informa um pico de 5,69 W/m³ em polarização, 840 mV em circuito aberto e 77 Ω por interrupção de corrente. Os três valores descrevem condições diferentes. A capacidade nominal do reator não resolve o volume usado no cálculo do pico. A eficiência coulômbica de 13,0% da tabela e a de 12,6% da seção 5 ficam retidas até confirmar as estatísticas.
 
-* Os 65 registros de [observações vinculadas](registered-observations.psv) vêm das tabelas de métodos, expansão externa e catálogo. As 64 observações associadas a artigos admitidos não são automaticamente dados de calibração: os estados atuais são `context_only` ou `quality_hold`.
-* [Braços da expansão externa](external-expansion-arms-index.psv) preserva a montagem completa por braço e os IDs dos resultados associados. Alguns braços são comparadores; a tabela registra também modificações de stack. Use os campos de câmara, aceitador, alimentação, eletrodos, separador e circuito para distinguir o que mudou.
-* [Valores contextuais de B18](context-observations.psv) registra 18 números do artigo `10.3389/fmicb.2018.03284`, incluindo condição e localizador. A unidade de produção de H₂ aparece como `rnmol` no XML e permanece em `quality_hold`; a curva de incrustação na Fig. 2 ainda não foi digitalizada.
+Em [Ul et al.](https://doi.org/10.1002/jctb.7357), a Tabela 3 informa 7,0 mA e 480 mW para a escova de carbono. Se o máximo de corrente ocorrer com o resistor de 10 Ω do método, a potência calculada é (0,007 A)² × 10 Ω = 0,00049 W = 0,49 mW. A fonte continua registrada com sua unidade. A revisão deve verificar a escala e se os picos pertencem à mesma condição.
 
-Uma aprovação do artigo e a prontidão de um número são estados diferentes. A aprovação informa que existe um controle elegível em alguma família F1–F6. A observação informa qual braço produziu o valor e sob que condições; o estado `context_only`/`quality_hold` impede que seja usado como dado de calibração sem nova análise.
+## Onde concentrar o trabalho
 
-## Como conferir proveniência
+O maior ganho imediato de triagem está nos 1.037 textos com identidade confirmada que aguardam a primeira decisão. Restam 99 corpos candidatos para confirmar. Das 5.958 publicações sem corpo recuperado, 1.190 têm uma rota aberta indicada. Um endereço indexado ainda pode exigir acesso. As filas originais se sobrepõem.
 
-- [Catálogo das 7.599 publicações](publications.psv.gz) — identidade, família, estado de documento e sinais de triagem.
-- [Decisões atuais](reviews.psv) e [histórico de revisões](review-history.psv) — decisão, escopo, localizador e justificativa.
-- [Tentativas de acesso](acquisition.psv) — rota, estado, bytes e hash. Uma tentativa com erro fica preservada quando outra rota recupera o documento.
-- [Braços e observações originais do catálogo](arms.psv) e [observations.psv](observations.psv).
-- [Auditoria dos lotes e commits](BATCH_HISTORY.md) — número de artigos revisados por commit, revisões de registro e falhas históricas do CI.
+Para a qualidade dos controles, priorizar os 16 artigos com alguma lacuna na seleção conservadora. Falta reconfirmar o corpo de [um artigo já admitido](https://doi.org/10.1016/j.biortech.2014.09.004). Oito artigos têm apenas leitura de seções registrada e seis não têm valor individual vinculado a um controle. Duas dessas seis publicações já têm curvas digitalizadas. Esses grupos se sobrepõem.
 
-## Padrão dos próximos commits
+## Reutilização dos dados
 
-O assunto do commit informa a **quantidade de artigos**, usando `Review N articles; A admitted, E excluded, P pending (Bxx)`. O corpo registra artigos novos e revisões de decisões anteriores separadamente. Quantidade de arquivos, braços e observações fica em campos próprios; nenhum desses números será apresentado como se fosse a quantidade de artigos. Os commits já publicados permanecem na ordem original e são explicados no histórico de lotes.
+A base SQLite reúne as publicações, os experimentos, as fontes, as decisões, as cinco filas e as coordenadas das curvas. A tabela `guide` explica os campos. A consulta `first_actions` prioriza uma ação por publicação, `control_gaps` reúne os controles com lacunas, `comparison_review` reúne a seleção conservadora e `consistency_checks` contém 24 recálculos de cinco estudos. Os dados originais continuam disponíveis. As conversões alteram apenas a escala da unidade. Limite de intervalo, desvio, área de referência e fase do ensaio têm campos próprios.
 
-## Verificação
+Os [recibos de aquisição](acquisition.psv) registram o endereço, o tamanho e a impressão digital da fonte consultada. Nos 75 registros `web_text`, a impressão digital corresponde ao texto principal renderizado. Em um deles, o cabeçalho da editora fornece o DOI e o texto do PDF confirma o título. Os artigos integrais não são redistribuídos. A disponibilidade dos links pode mudar.
+
+Para reconstruir localmente, use um nome de saída novo.
 
 ```sh
-python3 scripts/build-conventional-catalog.py --check --require-over-half
+python3 scripts/build-conventional-catalog.py --check
+python3 scripts/export-conventional-database.py MFC.sqlite
 ```
 
-A verificação compara as listas geradas com o catálogo de origem, confere seus hashes e mantém o denominador de 7.599. Retorna código 2 enquanto alguma das cinco etapas ainda não supera 50%.
+[Contagens auditadas](coverage.json) · [Registro de decisões](reviews.psv) · [Histórico anterior](BATCH_HISTORY.md)

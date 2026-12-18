@@ -1084,20 +1084,28 @@ Foram integrados oito valores escalares e 21 pontos digitizados da curva de corr
 
 Para F6, a leitura do método e do suplemento de Mohanty et al. confirmou o material dos eletrodos e o comparador Nafion 117. A receita imprime duas concentrações de ferricianeto incompatíveis entre si, e falta identificar quais ciclos do comparador foram acompanhados por reposição. Em Cao et al., a aclimatação de duas câmaras e a operação de dessalinização com três câmaras permanecem separadas. A carga e o calendário de reposições descritos para a dessalinização ainda não podem ser atribuídos à fase MFC. Os dois registros seguem pendentes. [Mohanty et al.](https://doi.org/10.3390/membranes11060454) · [Cao et al.](https://doi.org/10.1021/es901950j)
 
-O ponto de retomada está no catálogo com as decisões, localizadores e hashes publicados. Após o lote B17, há 1.158 publicações com corpo recuperado sem triagem individual. A próxima fila de métodos começa por `10.3389/fmicb.2018.03284` (PMC6340052), com sinal de F1. As dez decisões do B17 e seus localizadores estão em `reviews.psv`; a checagem reproduz a contagem de publicações e verifica os hashes do acervo disponível. [Catálogo](../research/conventional-arms/catalog/publications.psv.gz) · [Manifesto de fontes e suplementos](../research/conventional-arms/methods-expansion/sources.json)
-
 <a id="meta-cobertura"></a>
 ### 12.13 Conferência dos cinco percentuais
 
-A base permanece com **7.599 publicações**. Para superar 50%, cada etapa precisa alcançar 3.800. A checagem usa contagens inteiras e foi repetida após os lotes. [Cobertura e lacunas](../research/conventional-arms/catalog/coverage.json)
+#### Situação em 18 de dezembro de 2026
 
-| Etapa | Antes do B16 | B16 | B17 | B18 | Atual | Percentual | Faltam para superar 50% |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Corpo recuperado | 1.599 | +0 | +0 | +0 | 1.599 | 21,04% | 2.201 |
-| Texto com identidade confirmada | 1.467 | +0 | +0 | +0 | 1.467 | 19,31% | 2.333 |
-| Triagem ou revisão individual | 466 | +10 | +10 | +1 | 487 | 6,41% | 3.313 |
-| Métodos completos lidos | 197 | +10 | +10 | +1 | 218 | 2,87% | 3.582 |
-| Controle admitido em F1–F6 | 46 | +1 | +0 | +0 | 47 | 0,62% | 3.753 |
+O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
+
+| Etapa | Antes | Ganho | Total | Cobertura | Até 3.800 |
+|---|---:|---:|---:|---:|---:|
+| Texto recuperado | 1.599 | +42 | 1.641 | 21,59% | 2.159 |
+| Identidade do texto confirmada | 1.467 | +75 | 1.542 | 20,29% | 2.258 |
+| Triagem individual | 487 | +85 | 572 | 7,53% | 3.228 |
+| Métodos lidos por inteiro | 218 | +14 | 232 | 3,05% | 3.568 |
+| Artigo com controle F1–F6 | 47 | +1 | 48 | 0,63% | 3.752 |
+
+Mais da metade equivale a 3.800 artigos. Essa referência permite acompanhar a cobertura. A admissão depende da configuração experimental encontrada, e o catálogo pode conter menos de 3.800 estudos elegíveis.
+
+Entre os **48 artigos admitidos**, 47 têm identidade do texto confirmada, 40 têm leitura completa dos métodos registrada e 42 têm valores individuais associados a um controle. Ao exigir simultaneamente essas verificações e retirar os valores com alertas de qualidade, de independência ou de denominador, restam **45 relatos de 32 artigos para revisão comparativa**. Nenhum foi liberado automaticamente para calibrar o modelo.
+
+A fila atual tem 1.037 artigos com identidade confirmada sem triagem, 99 textos candidatos para confirmar e 5.958 textos para recuperar. Entre os controles, 16 publicações ainda precisam de recuperação, releitura, dados ou conferência adicional. As filas têm interseções. O [índice de dados](../research/conventional-arms/catalog/REVIEW_INDEX.md) mostra as prioridades, os resultados por experimento e a forma de acessar a base relacional.
+
+#### Histórico das verificações anteriores
 
 O catálogo conserva um denominador congelado de 7.599 publicações. Resumos, corpo recuperado, identidade confirmada, triagem, leitura completa dos métodos e admissão são estados distintos; só o último conta um controle quando configuração, alimentação e resposta estão ligadas ao mesmo braço. A auditoria de 69 arquivos HTML identificou onze páginas que continham apenas resumo, referências e instruções de acesso. Os registros preservam os hashes e marcam essas páginas como `preview_only`, sem contá-las como corpo. [Registro de aquisição](../research/conventional-arms/catalog/acquisition.psv) · [Acervo do PMC](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/)
 
@@ -1475,7 +1483,7 @@ As dez publicações foram excluídas das famílias consideradas. Os sinais de F
 | [10.1098/rsos.210996](https://doi.org/10.1098/rsos.210996) | F1 | Ânodo de feltro alimentado com água de chuva ou caldo nutritivo; não há acetato. |
 | [10.1155/2015/582471](https://doi.org/10.1155/2015/582471) | F1 | As montagens usam carvão ativado ou placas de grafite com FePc, sem o comparador Pt/C de F1. |
 
-| Etapa | Antes do B17 | B17 | B18 | Atual | Percentual | Faltam para 3.800 |
+| Etapa | Antes do B17 | B17 | B18 | Após B18 | Percentual | Faltam para 3.800 |
 |---|---:|---:|---:|---:|---:|---:|
 | Corpo recuperado | 1.599 | +0 | +0 | 1.599 | 21,04% | 2.201 |
 | Identidade documentada | 1.467 | +0 | +0 | 1.467 | 19,31% | 2.333 |
@@ -1483,7 +1491,6 @@ As dez publicações foram excluídas das famílias consideradas. Os sinais de F
 | Métodos completos lidos | 207 | +10 | +1 | 218 | 2,87% | 3.582 |
 | Controle admitido em F1–F6 | 47 | +0 | +0 | 47 | 0,62% | 3.753 |
 
-O próximo lote retoma a fila de métodos pendentes, começando por `10.3389/fmicb.2018.03284` (PMC6340052). A verificação exigida continua sendo `python3 scripts/build-conventional-catalog.py --check --require-over-half`; as cinco etapas ainda estão abaixo de 50%.
 
 #### Lote B18 · artigo de MFC fora das seis famílias iniciais
 

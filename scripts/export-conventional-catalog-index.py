@@ -2,6 +2,8 @@
 import csv
 import gzip
 import json
+import runpy
+from decimal import Decimal
 from collections import defaultdict
 from io import StringIO
 from pathlib import Path
@@ -15,6 +17,66 @@ INDEX_FILES = (
     "registered-observations.psv",
     "external-expansion-arms-index.psv",
 )
+
+
+METHOD = runpy.run_path(str(Path(__file__).with_name("audit-conventional-methods.py")))
+# A conversion only changes the scale. It cannot change the denominator, test or statistic.
+UNITS = {
+    "mV": ("V", "0.001"), "mA": ("A", "0.001"), "mW": ("W", "0.001"),
+    "uW": ("W", "0.000001"), "mA/m2": ("A/m2", "0.001"), "mA/cm2": ("A/m2", "10"),
+    "mW/m2": ("W/m2", "0.001"), "uW/cm2": ("W/m2", "0.01"),
+    "mg/L": ("kg/m3", "0.001"), "mmol": ("mol", "0.001"),
+    **{u: (u, "1") for u in ("V", "W/m2", "A/m2", "W/m3", "J/m3", "J", "ohm", "ohm m2", "%", "C", "day")},
+}
+RELATED = {
+    "O003": "O003-O005", "O004": "O003-O005", "O005": "O003-O005",
+    "O013": "O013-O015", "O014": "O013-O015", "O015": "O013-O015",
+    "EXO002": "X001-X009", "EXO003": "X001-X009", "EXO004": "X001-X009", "EXO016": "X001-X009",
+}
+
+
+def normalized(obs):
+    """Preserve originals, flag ranges, and never guess a unit for held records."""
+    unit = obs.get("unit") or obs["unit_as_published"]
+    spread = obs.get("spread_or_upper") or obs["spread"]
+    statistic = obs.get("statistic") or obs["reported_statistic"]
+    value = Decimal(obs["value"])
+    if not value.is_finite() or obs["status"] not in {"quality_hold", "context_only"}:
+        raise ValueError(f"Invalid value or status: {obs['id']}")
+    if not obs["locator"].strip() or obs["locator"] == "NR":
+        raise ValueError(f"Missing evidence location: {obs['id']}")
+    if spread != "NR":
+        other = Decimal(spread)
+        if not other.is_finite() or other < (value if statistic == "reported_range" else 0):
+            raise ValueError(f"Invalid upper bound or spread: {obs['id']}")
+    elif statistic == "reported_range":
+        raise ValueError(f"Missing range endpoint: {obs['id']}")
+    if unit not in UNITS:
+        if obs["status"] != "quality_hold":
+            raise ValueError(f"Unresolved unit needs review: {unit}")
+        return dict(normalized_value="NR", normalized_spread_or_upper="NR", normalized_unit="NR")
+    output, multiplier = UNITS[unit]
+    return dict(normalized_value=format(value * Decimal(multiplier), "f"),
+                normalized_spread_or_upper="NR" if spread == "NR" else format(other * Decimal(multiplier), "f"),
+                normalized_unit=output)
+
+
+def arm_family(arm, publication):
+    expected = METHOD["family"](arm)
+    if expected and expected in publication["families"].split() and arm["role"] != "standard_protocol":
+        return expected
+    return "NR"
+
+
+def measurement_flags(obs):
+    flags = []
+    if obs["status"] == "quality_hold":
+        flags.append("quality_hold")
+    if obs["basis"] in {"area_conflict", "area_electrode_projected_unspecified", "volume_unspecified", "area_nr"}:
+        flags.append("check_denominator")
+    if obs["id"] in RELATED:
+        flags.append("check_independence")
+    return " ".join(flags) or "context_only"
 
 
 def read_table(path):
@@ -40,7 +102,7 @@ def write_table(path, columns, rows):
     path.write_bytes(render_table(columns, rows))
 
 
-def build_index(output=CATALOG):
+def build_index(output=CATALOG, *, arm_records=None):
     publications = read_table(output / "publications.psv.gz")
     reviews = read_table(output / "reviews.psv")
     pub_by_key, pub_by_alias = {}, {}
@@ -108,6 +170,9 @@ def build_index(output=CATALOG):
             if pub is None:
                 raise ValueError(f"Arm source cannot be resolved to a catalog article: {arm['arm_id']}")
             enriched = dict(arm, _registry=registry, _doi=doi_key(doi), _pub_key=pub["key"])
+            enriched["arm_family"] = arm_family(arm, pub)
+            if arm_records is not None:
+                arm_records.append(enriched)
             arms_by_id[arm["arm_id"]] = enriched
             arms_by_pub[pub["key"]].append(enriched)
             if registry == "external":
@@ -119,7 +184,7 @@ def build_index(output=CATALOG):
         ("catalog", output / "observations.psv"),
     )
     observations_by_pub, observations_by_arm = defaultdict(list), defaultdict(list)
-    observation_rows = []
+    observation_rows, ids = [], set()
     for registry, path in observation_groups:
         if not path.exists():
             continue
@@ -127,6 +192,9 @@ def build_index(output=CATALOG):
             arm = arms_by_id.get(observation["arm_id"])
             if arm is None:
                 raise ValueError(f"Observation lacks a registered arm: {observation['id']}")
+            if observation["id"] in ids:
+                raise ValueError(f"Repeated observation ID: {observation['id']}")
+            ids.add(observation["id"])
             pub = pub_by_key[arm["_pub_key"]]
             observations_by_pub[pub["key"]].append(observation)
             observations_by_arm[arm["arm_id"]].append(observation)
@@ -148,7 +216,20 @@ def build_index(output=CATALOG):
                 "n_reactors": observation["n_reactors"], "load_ohm": observation["load_ohm"],
                 "status": observation["status"], "locator": observation["locator"],
                 "extraction": observation["extraction"], "notes": observation["notes"],
+                "arm_family": arm["arm_family"], **normalized(observation),
+                "review_flags": measurement_flags(observation),
+                "related_group": RELATED.get(observation["id"], "NR"),
             })
+
+    context_path = output / "context-observations.psv"
+    if context_path.exists():
+        for item in read_table(context_path):
+            pub = publication_for_key(item["doi"])
+            if (pub is None or item["id"] in ids or not item["phase_or_condition"].strip() or
+                    (item["pmcid"] != "NR" and item["pmcid"] not in pub["pmcid"].split())):
+                raise ValueError(f"Unresolved, duplicated or incomplete context record: {item['id']}")
+            normalized(item)
+            ids.add(item["id"])
 
     def arm_count(pub_key, registry):
         return sum(arm["_registry"] == registry for arm in arms_by_pub[pub_key])
@@ -158,7 +239,8 @@ def build_index(output=CATALOG):
         for observation in sorted(observations_by_pub[pub_key], key=lambda row: (row["metric"], row["id"])):
             value = observation["metric"] + "=" + observation["value"]
             if observation["spread_or_upper"] != "NR":
-                value += "±" + observation["spread_or_upper"]
+                symbol = "–" if observation["statistic"] == "reported_range" else "±"
+                value += symbol + observation["spread_or_upper"]
             entries.append(f"{value} {observation['unit']} [{observation['arm_id']}; {observation['status']}]")
         return "; ".join(entries) or "no_registered_numeric_observation"
 

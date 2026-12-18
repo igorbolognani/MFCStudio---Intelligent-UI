@@ -31,6 +31,8 @@ UNITS = {
     "charge_per_cycle": {"C"}, "time_to_stable_voltage": {"day"},
     "energy_recovery_density": {"J/m3"}, "charge_transfer_resistance": {"ohm"},
     "internal_resistance_eis": {"ohm"},
+    "internal_resistance_current_interrupt": {"ohm"},
+    "open_circuit_voltage": {"mV"}, "peak_volumetric_power_density": {"W/m3"},
 }
 
 

@@ -408,6 +408,8 @@ def apply_reviews(catalog, output):
         ):
             raise ValueError(f"Control confirmation requires an existing arm and documented methods: {review['key']}")
         row["scopes"].add(review["scope"])
+        if decision == "exclude" and row["decisions"] == {"pending"}:
+            row["decisions"].discard("pending")
         row["decisions"].add(decision)
         row["evidence"].add("catalog_individual_review")
 
@@ -488,7 +490,7 @@ def summarize(rows, output):
                  "document-conflicts.psv", "review-attachments.psv", "arms.psv", "observations.psv",
                  "approved-F1-F6.psv", "excluded-F1-F6.psv", "pending-F1-F6.psv",
                  "registered-observations.psv", "external-expansion-arms-index.psv",
-                 "context-observations.psv"):
+                 "context-observations.psv", "editorial-alerts.psv"):
         path = output / name
         if path.exists():
             summary["hashes"][name] = sha256(path.read_bytes()).hexdigest()
@@ -501,6 +503,20 @@ def summarize(rows, output):
             raise ValueError(f"Ledger identity is absent or ambiguous: {key}")
         return aliases.pop()
 
+    if "editorial-alerts.psv" in summary["hashes"]:
+        blocked = set()
+        for alert in read(output / "editorial-alerts.psv"):
+            article = alert["key"]
+            notice = alert["notice_key"]
+            if (article not in seen_keys or article in blocked or alert["status"] != "retracted" or
+                    not alert["source"].startswith("https://") or
+                    (notice != "NR" and (notice not in seen_keys or notice == article))):
+                raise ValueError(f"Invalid editorial alert: {article}")
+            blocked.add(article)
+            blocked.update(values(notice))
+        if any(row["key"] in blocked and row["families"] != "NR" for row in rows):
+            raise ValueError("Retracted publication or notice cannot be an admitted control")
+        summary["editorial_alerts"] = len(blocked)
     if "acquisition.psv" in summary["hashes"]:
         acquisition = read(output / "acquisition.psv")
         publications = {canonical(item) for item in acquisition if item["state"] != "no_route_tested"}

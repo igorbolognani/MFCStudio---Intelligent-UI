@@ -4,7 +4,9 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from csv import DictReader
 from hashlib import md5, sha256
+from html import unescape
 from pathlib import Path
+from unicodedata import normalize
 from tempfile import TemporaryDirectory
 from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
@@ -419,7 +421,7 @@ def pmc_provider_history(history):
 
 
 def original_path(directory, key, fmt):
-    if fmt not in {"xml", "bioc_xml", "html", "pdf"}:
+    if fmt not in {"xml", "bioc_xml", "html", "pdf", "web_text"}:
         raise ValueError(f"Unknown document format: {fmt}")
     extension = "xml" if fmt == "bioc_xml" else fmt
     return directory / sha256(key.encode()).hexdigest()[:16] / f"article.{extension}"
@@ -715,6 +717,35 @@ def acquire_pdfs(directory, batch, sources):
     print(json.dumps(dict(Counter(item["state"] for item in records)), sort_keys=True))
 
 
+def rendered_identity(data, row):
+    """Check a complete main-text transcription after human review of its source and continuity."""
+    def compact(value):
+        value = re.sub(r"<[^>]+>", "", unescape(value))
+        return re.sub("[^a-z0-9]", "", normalize("NFKD", value.casefold()))
+
+    body = data.decode("utf-8")
+    closing = re.compile(
+        r"^(?:#{1,4} )?(?:[0-9. ]+)?(?:conclu|reference|acknowl|funding|conflict of interest|"
+        r"data availab|additional information|bibliogra|结论|参考文献)", re.I | re.M)
+    end = closing.search(body, 2000)
+    if (len(body) < 4000 or not end or
+            re.search(r"checking your browser|lines omitted|unusual traffic", body, re.I)):
+        raise ValueError("Missing complete rendered body or blocked page")
+    head = body[:min(12000, end.start())]
+    title = compact(row["title"])
+    dois = [C["doi_key"](value) for value in values(row["doi"])]
+    if len(title) < 12 or title not in compact(head):
+        raise ValueError("Article title does not match rendered header")
+    if "--- PUBLISHED MAIN TEXT ---" in body:
+        main = body.split("--- PUBLISHED MAIN TEXT ---", 1)[1]
+        if title not in compact(main[:5000]) or len(main) < 4000 or not closing.search(main, 2000):
+            raise ValueError("Publisher record does not match article body")
+    for doi in sorted(dois):
+        if doi.startswith("10.") and re.search(r"(?<![\w.])" + re.escape(doi) + r"(?![\w/-])", head, re.I):
+            return "doi_and_title:" + doi
+    raise ValueError("Article DOI does not match rendered header")
+
+
 def merge_receipts(rows, ledger, receipt_files):
     known = {(item["key"], item["route_group"]): item for item in ledger}
     for path in receipt_files:
@@ -743,6 +774,10 @@ def merge_receipts(rows, ledger, receipt_files):
                     raise ValueError(f"Original differs from receipt: {key}")
                 if item["state"] == "identity_verified" and item["identity_basis"] in {"", "NR"}:
                     raise ValueError(f"Identity basis missing: {key}")
+                if item["format"] == "web_text" and (
+                        item["state"] != "identity_verified" or
+                        item["identity_basis"] != rendered_identity(original.read_bytes(), row)):
+                    raise ValueError(f"Unverified rendered source: {key}")
             target = STATES[item["state"]]
             if C["DOC"][target] > C["DOC"][row["document"]]:
                 row["document"] = target
@@ -863,6 +898,9 @@ def merge_reviews(rows, ledger, review_files, registered_families=None,
                     not item["source"].startswith("https://")):
                 raise ValueError(f"Review lacks verified body, scope or provenance: {item['key']}")
             labels = (values(row["decisions"]) - {"unreviewed"}) | {item["decision"]}
+            if prior is None and item["decision"] == "exclude" and row["decisions"] == "pending":
+                # A located individual review resolves a historical pending-only access decision.
+                labels.discard("pending")
             if item["decision"] == "confirm_existing_control":
                 if registered_arms is None:
                     registered_arms = C["historical"]()
@@ -930,6 +968,7 @@ def stage(directory, output, receipt_files, review_files, arm_files, observation
             write(draft / "observations.psv", observation_columns, observations)
         values_in_order = list(rows.values())
         write(draft / "publications.psv.gz", list(values_in_order[0]), values_in_order)
+        C["INDEX"]["export"](draft)
         save(draft / "coverage.json", C["summarize"](values_in_order, draft))
         checked_catalogue(draft)
         draft.rename(output)
