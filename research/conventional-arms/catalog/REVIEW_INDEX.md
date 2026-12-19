@@ -1,5 +1,12 @@
 # Base de evidências de células a combustível microbianas
 
+## Atualização da base consultável — 19 de dezembro de 2026, etapa 33
+
+A base SQLite e o painel mantidos na Biblioteca estão em **1.733 publicações triadas (22,81%)** das 7.599, com 1.752 corpos recuperados, 1.715 identidades confirmadas, 257 métodos completos, 49 trabalhos admitidos e 625 registros numéricos. Meta de 30%: 2.280 triagens; faltam 547. A triagem bibliográfica de uma publicação com identidade confirmada não equivale à releitura completa de métodos nem à admissão. Há 46 triagens históricas ainda sem identidade integral confirmada.
+
+O delta auditável desta rodada está em [etapa33-delta.json](etapa33-delta.json), com decisões, recibos documentais e valores de contexto. O [mecanismo de busca em lote](../../../scripts/catalog-repository-batch.py) opera sobre a base SQLite em modo somente leitura e evita repetir DOIs já encontrados. O snapshot PSV/coverage.json e o texto histórico abaixo continuam representando o estado anterior do repositório, e não a cobertura atual da Biblioteca; não somar as duas tabelas.
+
+
 ## Cobertura em 18 de dezembro de 2026
 
 O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
