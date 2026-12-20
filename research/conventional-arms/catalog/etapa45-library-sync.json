@@ -6,7 +6,7 @@
     "sqlite": "MFC-base-atualizada.sqlite",
     "sqlite_version": 25,
     "dashboard": "MFC-progresso.html",
-    "dashboard_version": 26,
+    "dashboard_version": 27,
     "measurements_csv": "MFC-medicoes-revisadas.csv",
     "measurements_csv_version": 11
   },
