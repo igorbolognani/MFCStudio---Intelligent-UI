@@ -1,0 +1,97 @@
+{
+  "stage": 46,
+  "updated_at": "2026-12-20",
+  "denominator": 7599,
+  "library_source_of_truth": {
+    "sqlite": "MFC-base-atualizada.sqlite",
+    "sqlite_version": 26,
+    "dashboard": "MFC-progresso.html",
+    "dashboard_version": 28,
+    "measurements_csv": "MFC-medicoes-revisadas.csv",
+    "measurements_csv_version": 12
+  },
+  "coverage_before": {
+    "full_text_state": 1956,
+    "identity_confirmed": 1936,
+    "screened": 1911,
+    "complete_methods": 291,
+    "admitted_F1_F6": 51,
+    "total_measurements": 982
+  },
+  "coverage_after": {
+    "full_text_state": 1958,
+    "identity_confirmed": 1943,
+    "screened": 1975,
+    "screened_with_confirmed_identity": 1939,
+    "complete_methods": 390,
+    "admitted_F1_F6": 54,
+    "total_measurements": 995
+  },
+  "rates_percent": {
+    "full_text_state": 25.77,
+    "identity_confirmed": 25.57,
+    "screened": 25.99,
+    "screened_with_confirmed_identity": 25.52,
+    "complete_methods": 5.13,
+    "admitted_F1_F6": 0.71
+  },
+  "thirty_percent_triage_target": {
+    "required": 2280,
+    "remaining_by_raw_screened_count": 305,
+    "remaining_by_confirmed_identity_count": 341,
+    "pending_identity_among_screened": 36
+  },
+  "stage46_change": {
+    "new_full_text_bodies": 2,
+    "new_identity_confirmations": 7,
+    "new_triages": 64,
+    "new_complete_methods": 99,
+    "new_admissions": 3,
+    "new_measurements": 13,
+    "rejected_metric_candidates": 4
+  },
+  "new_admissions": [
+    {
+      "doi": "10.1039/c7ra04571a",
+      "families": [
+        "F4"
+      ],
+      "arms": 1,
+      "evidence": "Controle tubular single-chamber com ânodo carbon brush, acetato fed-batch, ar e Pt/C; PDF RSC lido integralmente online, sem hash local."
+    },
+    {
+      "doi": "10.1039/c6ee01145d",
+      "families": [
+        "F3",
+        "F4"
+      ],
+      "arms": 2,
+      "evidence": "Controles single-bottle de ânodo brush/acetato com cátodo AC e Pt/C; braços separados e PDF RSC revisado online, sem hash local."
+    },
+    {
+      "doi": "10.3389/fmicb.2016.01965",
+      "families": [
+        "F4"
+      ],
+      "arms": 1,
+      "evidence": "Somente o braço alimentado com acetato; PDF oficial Frontiers CC BY arquivado, hash conferido; ensaios RB5/DRO excluídos."
+    }
+  ],
+  "measurement_quality": {
+    "audited_cases": 50,
+    "pass": 34,
+    "pending": 15,
+    "context_only_no_family": 1,
+    "arm_links": [
+      "R45-58c8dbe4be212cb",
+      "R45-ad5ef7d2c830107"
+    ],
+    "Imax_pending": "A medição MFC-CB 6,17 A/m² não recebeu arm_id porque o denominador de área não está explícito.",
+    "context_added": "0,71 V sob 950 Ω para MFC de wetland aerado com nanobolhas, sem família F1–F6."
+  },
+  "identity_rights_notes": [
+    "O preprint Research Square de 10.1007/s11356-022-22467-1 foi confirmado como preprint CC BY 4.0; não foi tratado como PDF final e a relação formal Crossref não existe.",
+    "Os PDFs de 10.1016/j.jpowsour.2018.11.054 e 10.1016/j.cej.2018.07.017 permaneceram pendentes por falta de licença aberta/acordo de hospedagem documentado."
+  ],
+  "snapshot_parity": "coverage.json e PSV permanecem no snapshot anterior do repositório e não foram somados aos dados atuais da Biblioteca."
+}
