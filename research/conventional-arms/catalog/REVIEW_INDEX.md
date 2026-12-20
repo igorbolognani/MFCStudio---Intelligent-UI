@@ -1,10 +1,19 @@
-## Atualização da base consultável — 20 de dezembro de 2026, sincronização da etapa 45
+## Atualização da base consultável — 20 de dezembro de 2026, etapa 46
 
-A base SQLite e o painel mantidos na Biblioteca registram **1.911 publicações triadas (25,15%)** das 7.599: 1.956 textos recuperados, 1.936 identidades confirmadas, 291 métodos completos e 51 trabalhos admitidos em F1–F6. Para chegar a 30% são necessárias 2.280 triagens: faltam 369 pelo total bruto, ou 409 se forem contadas apenas triagens com identidade documental confirmada. Das 1.911 triagens, 1.871 têm texto de identidade confirmada e 40 permanecem históricas sem essa confirmação.
+A base SQLite, o painel e o CSV da Biblioteca estão na etapa 46 (versões 26, 28 e 12). O denominador permanece fixo em **7.599 publicações**.
 
-A etapa acrescentou um corpo integral recuperado, duas admissões documentadas (Rossi et al., F3; Chignell et al., F1) e 213 registros de medição rastreáveis; seis entradas inconsistentes ou duplicadas foram descartadas. A base contém agora 982 medições. Os métodos, braços e limites de interpretação estão resumidos no [delta auditável da Biblioteca](etapa45-library-sync.json).
+- **1.958** registros têm corpo de texto marcado na base; **1.943** têm identidade documental confirmada.
+- **1.975 triagens (25,99%)**; **1.939** delas com identidade confirmada e **36** triagens históricas ainda sem essa confirmação.
+- **390** leituras completas de métodos; **54** publicações admitidas em F1–F6.
+- A meta de 30% requer 2.280 triagens: faltam **305** pelo total bruto ou **341** usando somente triagens com identidade confirmada.
 
-**A fonte atual é a base SQLite da Biblioteca.** Os PSV e o `coverage.json` versionados abaixo ainda representam o snapshot anterior do repositório; esses números históricos não devem ser somados aos da Biblioteca nem tratados como exportação sincronizada atual. A triagem bibliográfica não equivale à releitura completa dos métodos nem à admissão.
+Na etapa 46 houve +64 triagens, +7 identidades confirmadas, +99 métodos completos, +3 admissões e +13 medições contextualizadas (995 no CSV). Dois novos corpos foram arquivados com fonte e hash; um preprint CC BY foi confirmado e mantido identificado como preprint, sem ser tratado como a versão final.
+
+A auditoria de qualidade guardada na SQLite contém 50 casos: 34 aprovados, 15 pendentes e um resultado contextual sem família. Dois dados foram ligados ao braço L114-CB; uma densidade de corrente continua sem vínculo por falta de denominador documentado. Uma tensão de 0,71 V do grupo com nanobolhas foi incorporada como contexto, sem família ou braço F1–F6.
+
+Dois PDFs Elsevier encontrados em páginas de grupos universitários não tinham licença aberta ou acordo de hospedagem documentado; não foram promovidos a corpos confirmados nesta rodada. A revisão não altera os gates científicos nem preenche valores por inferência.
+
+**Fonte de verdade: os três arquivos atuais da Biblioteca.** Os PSV e o coverage.json versionados abaixo ainda são um snapshot anterior do repositório; esses números históricos não devem ser somados aos números atuais da Biblioteca. O [delta auditável da etapa 46](etapa46-library-sync.json) registra a atualização e as ressalvas.
 
 ## Snapshot anterior do repositório — 18 de dezembro de 2026
 
@@ -37,11 +46,11 @@ No [controle de Pt/C](https://doi.org/10.3389/fchem.2023.1273161), a Tabela 1 da
 
 Em [Ul et al.](https://doi.org/10.1002/jctb.7357), a Tabela 3 informa 7,0 mA e 480 mW para a escova de carbono. Se o máximo de corrente ocorrer com o resistor de 10 Ω do método, a potência calculada é (0,007 A)² × 10 Ω = 0,00049 W = 0,49 mW. A fonte continua registrada com sua unidade. A revisão deve verificar a escala e se os picos pertencem à mesma condição.
 
-## Onde concentrar o trabalho
+## Próximas filas — fonte SQLite da etapa 46
 
-O maior ganho imediato de triagem está nos 1.037 textos com identidade confirmada que aguardam a primeira decisão. Restam 99 corpos candidatos para confirmar. Das 5.958 publicações sem corpo recuperado, 1.190 têm uma rota aberta indicada. Um endereço indexado ainda pode exigir acesso. As filas originais se sobrepõem.
+Há **5.641 publicações sem corpo de texto marcado**; **1.071** têm uma rota aberta indicada, que ainda precisa entregar um arquivo verificável. A fila priorizada contém 5.633 tentativas de recuperação, 15 confirmações de corpo/identidade, 3 primeiras triagens, 141 leituras completas de métodos, 37 verificações de admissão e 15 lacunas de dados.
 
-Para a qualidade dos controles, priorizar os 16 artigos com alguma lacuna na seleção conservadora. Falta reconfirmar o corpo de [um artigo já admitido](https://doi.org/10.1016/j.biortech.2014.09.004). Oito artigos têm apenas leitura de seções registrada e seis não têm valor individual vinculado a um controle. Duas dessas seis publicações já têm curvas digitalizadas. Esses grupos se sobrepõem.
+Quatro publicações com identidade confirmada ainda aguardam a primeira triagem. Trinta e seis triagens anteriores continuam sem identidade documental confirmada. A prioridade de 30% segue em 305 triagens brutas ou 341 triagens estritamente confirmadas.
 
 ## Reutilização dos dados
 
