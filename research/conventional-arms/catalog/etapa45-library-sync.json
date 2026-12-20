@@ -1,0 +1,70 @@
+{
+  "stage": "45",
+  "updated_at": "2026-12-20",
+  "denominator": 7599,
+  "library_source_of_truth": {
+    "sqlite": "MFC-base-atualizada.sqlite",
+    "sqlite_version": 25,
+    "dashboard": "MFC-progresso.html",
+    "dashboard_version": 26,
+    "measurements_csv": "MFC-medicoes-revisadas.csv",
+    "measurements_csv_version": 11
+  },
+  "coverage_before": {
+    "full_text_recovered": 1955,
+    "identity_confirmed": 1934,
+    "screened": 1855,
+    "complete_methods": 277,
+    "admitted_F1_F6": 49,
+    "total_measurements": 769
+  },
+  "coverage_after": {
+    "full_text_recovered": 1956,
+    "identity_confirmed": 1936,
+    "screened": 1911,
+    "complete_methods": 291,
+    "admitted_F1_F6": 51,
+    "total_measurements": 982
+  },
+  "rates_percent": {
+    "full_text_recovered": 25.74,
+    "identity_confirmed": 25.48,
+    "screened": 25.15,
+    "screened_with_confirmed_identity": 24.62,
+    "complete_methods": 3.83,
+    "admitted_F1_F6": 0.67
+  },
+  "thirty_percent_triage_target": {
+    "required": 2280,
+    "remaining_by_raw_screened_count": 369,
+    "remaining_by_confirmed_identity_count": 409,
+    "pending_identity_among_screened": 40
+  },
+  "work": {
+    "retrieval_attempts": 425,
+    "newly_recovered_full_texts": 1,
+    "persisted_new_documents_including_confirmation_copy": 2,
+    "accepted_review_evidence_entries": 75,
+    "actual_catalog_state_changes": 67,
+    "new_metric_entries": 213,
+    "rejected_metric_entries": 6,
+    "new_admissions": [
+      {
+        "doi": "10.1021/acs.est.8b06004",
+        "family": "F3",
+        "evidence": "two activated-carbon cathode arms; measured peak power densities 1.71±0.08 and 1.38±0.04 W/m²; DOI/title and full methods reviewed"
+      },
+      {
+        "doi": "10.1186/s13068-018-1111-2",
+        "family": "F1",
+        "evidence": "full article and supplement reviewed; single-chamber air cathode, Pt/C at 0.5 mg Pt/cm², 30 mM acetate, fed-batch, 1 kΩ"
+      }
+    ]
+  },
+  "quality_notes": [
+    "Chignell et al. current density 0.764±0.035 A/m² remains contextual: the paper does not specify the normalized face, and the dispersion type is unspecified.",
+    "Measure and identity collisions were rejected or left pending; no automatic admission or inferred missing values.",
+    "The panel now displays the 64-item first-screening queue, the 1,871 identity-confirmed triages, and 40 historical triages awaiting identity confirmation."
+  ],
+  "snapshot_parity": "The repository's existing coverage.json and PSV exports remain the older repository snapshot. They are not added to these Library counts; this delta records the newer Library source separately."
+}
