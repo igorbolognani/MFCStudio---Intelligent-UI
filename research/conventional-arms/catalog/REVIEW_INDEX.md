@@ -1,13 +1,12 @@
-# Base de evidências de células a combustível microbianas
+## Atualização da base consultável — 20 de dezembro de 2026, sincronização da etapa 45
 
-## Atualização da base consultável — 19 de dezembro de 2026, etapa 33
+A base SQLite e o painel mantidos na Biblioteca registram **1.911 publicações triadas (25,15%)** das 7.599: 1.956 textos recuperados, 1.936 identidades confirmadas, 291 métodos completos e 51 trabalhos admitidos em F1–F6. Para chegar a 30% são necessárias 2.280 triagens: faltam 369 pelo total bruto, ou 409 se forem contadas apenas triagens com identidade documental confirmada. Das 1.911 triagens, 1.871 têm texto de identidade confirmada e 40 permanecem históricas sem essa confirmação.
 
-A base SQLite e o painel mantidos na Biblioteca estão em **1.733 publicações triadas (22,81%)** das 7.599, com 1.752 corpos recuperados, 1.715 identidades confirmadas, 257 métodos completos, 49 trabalhos admitidos e 625 registros numéricos. Meta de 30%: 2.280 triagens; faltam 547. A triagem bibliográfica de uma publicação com identidade confirmada não equivale à releitura completa de métodos nem à admissão. Há 46 triagens históricas ainda sem identidade integral confirmada.
+A etapa acrescentou um corpo integral recuperado, duas admissões documentadas (Rossi et al., F3; Chignell et al., F1) e 213 registros de medição rastreáveis; seis entradas inconsistentes ou duplicadas foram descartadas. A base contém agora 982 medições. Os métodos, braços e limites de interpretação estão resumidos no [delta auditável da Biblioteca](etapa45-library-sync.json).
 
-O delta auditável desta rodada está em [etapa33-delta.json](etapa33-delta.json), com decisões, recibos documentais e valores de contexto. O [mecanismo de busca em lote](../../../scripts/catalog-repository-batch.py) opera sobre a base SQLite em modo somente leitura e evita repetir DOIs já encontrados. O snapshot PSV/coverage.json e o texto histórico abaixo continuam representando o estado anterior do repositório, e não a cobertura atual da Biblioteca; não somar as duas tabelas.
+**A fonte atual é a base SQLite da Biblioteca.** Os PSV e o `coverage.json` versionados abaixo ainda representam o snapshot anterior do repositório; esses números históricos não devem ser somados aos da Biblioteca nem tratados como exportação sincronizada atual. A triagem bibliográfica não equivale à releitura completa dos métodos nem à admissão.
 
-
-## Cobertura em 18 de dezembro de 2026
+## Snapshot anterior do repositório — 18 de dezembro de 2026
 
 O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
 
