@@ -1,24 +1,23 @@
-## Atualização da base consultável — 21 de dezembro de 2026, etapa 48
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 49
 
-A base SQLite, o painel e o CSV da Biblioteca estão na etapa 48 (versões 28, 30 e 14). O denominador permanece fixo em **7.599 publicações**.
+O denominador continua fixo em **7.599 publicações**. A etapa 49 verificou seis filas PubMed e atualizou a base SQLite e o painel salvos na Biblioteca.
 
 | Etapa | Antes | Atual | Ganho |
 |---|---:|---:|---:|
-| Texto recuperado | 1.961 | 1.967 | +6 |
-| Identidade documental confirmada | 1.946 | 1.952 | +6 |
-| Triagem total (bibliográfica e documental) | 1.981 | 2.463 | +482 |
-| Métodos completos | 431 | 444 | +13 |
-| Admissão F1–F6 | 56 | 60 | +4 |
-| Registros numéricos | 1.127 | 1.179 | +52 |
+| Texto recuperado | 1.967 | 1.967 | +0 |
+| Identidade documental confirmada | 1.952 | 1.952 | +0 |
+| Triagem total (bibliográfica e documental) | 2.463 | 5.500 | +3.037 |
+| Métodos completos | 444 | 444 | +0 |
+| Admissão F1–F6 | 60 | 60 | +0 |
+| Registros numéricos | 1.179 | 1.179 | +0 |
 
-**32,41% na triagem total**. A meta de 30% foi superada no indicador combinado. Há 1.951 triagens com identidade do documento integral confirmada (25,67%), 506 com identidade bibliográfica verificada sem corpo confirmado e seis com identidade pendente. 2.038 decisões estão concluídas e 425 pendentes. Não confundir a triagem bibliográfica baseada em DOI/título e resumo ou tipo documental explícito com leitura integral dos métodos. A identidade documental não foi promovida somente por DOI.
+**72,38% do catálogo está triado**, 940 publicações acima da meta de 60%. Os seis lotes tinham 3.123 chaves distintas. Foram incorporadas 3.037 triagens bibliográficas: 3.035 com resumo individual do PubMed e duas com tipo documental explícito. Outras 86 ficaram fora da contagem: 75 sem DOI confirmado, oito sem resumo nem tipo suficiente, duas com divergência de título e uma sem decisão/registro-fonte. Não houve colisões de DOI ou chave entre os registros incorporados.
 
-Foram revisados 25 estudos com métodos já lidos, admitidos quatro artigos (cinco braços experimentais, um protocolo reaproveitado), resolvidas cinco exclusões e recuperados seis textos integrais. Quatro suplementos foram consultados na revisão metodológica. O CSV recebeu 52 valores, dos quais 15 foram retidos por conflito de unidade, área de normalização ou condição de carga. A auditoria de 23 medições preexistentes manteve uma pendência de denominador. Uma retratação foi confirmada no aviso DOI 10.1016/j.scitotenv.2026.182127.
+A comparação de títulos decodifica entidades HTML antes de retirar marcações, corrigindo falsos desencontros como fórmulas com subscritos e sobrescritos. As decisões são preliminares: 2.758 publicações continuam pendentes de texto integral/métodos; 279 foram excluídas da evidência experimental por tipo documental ou alerta editorial. Três retratações foram sinalizadas.
 
-A busca de metadados em lotes é retomável, com registro por DOI e sem promoção automática de estados: [script de descoberta bibliográfica](catalog_batch_metadata.py). Um lote com evidências repetidas incompatíveis entre DOIs (100 registros) foi mantido fora das contagens até correção. Os registros de acesso e a qualidade numérica permanecem auditáveis no SQLite.
+Texto integral, métodos completos, admissões e medições mantêm contagens próprias. Esta execução não acrescentou corpos recuperados, leituras de métodos, admissões F1–F6 ou linhas numéricas. O CSV de medições permanece na versão 14, com 1.179 linhas; um CSV bibliográfico separado registra os 3.123 registros dos seis lotes e seus resultados de conferência.
 
-**Fonte de verdade: os três arquivos atuais da Biblioteca.** Os PSV e coverage.json versionados abaixo ainda são um snapshot anterior do repositório e não devem ser somados aos resultados atuais. O [delta auditável da etapa 48](etapa48-library-sync.json) registra números, hashes, delimitações e versões.
-
+Os artefatos atuais da Biblioteca estão na [auditoria da etapa 49](etapa49-library-sync.json), que registra hashes, versões, critérios e pendências. O [CSV bibliográfico da etapa 49](../../../) permanece na Biblioteca junto à base e ao painel. Os PSV versionados e `coverage.json` abaixo são snapshots anteriores do repositório; não devem ser somados aos resultados atuais.
 ## Snapshot anterior do repositório — 18 de dezembro de 2026
 
 O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
