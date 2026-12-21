@@ -1,3 +1,26 @@
+## Atualização — 21 de dezembro de 2026, etapa 54
+
+O catálogo mantém denominador fixo de **7.599 publicações**. A triagem passou a **5.507/7.599 (72,47%)**. Esta rodada não recuperou texto integral; confirmou uma identidade documental, acrescentou uma leitura completa de métodos e triou três resumos oficiais como pendentes.
+
+| Dimensão | Antes | Atual | Ganho |
+|---|---:|---:|---:|
+| Texto recuperado | 1.969 | 1.969 | +0 |
+| Identidade confirmada | 1.954 | 1.955 | +1 |
+| Triagem | 5.504 | 5.507 | +3 |
+| Métodos completos | 448 | 449 | +1 |
+| Admissões F1–F6 | 60 | 60 | +0 |
+| Medições | 1.267 em 184 publicações | 1.310 em 185 | +43 IDs em 1 artigo |
+
+A identidade de **10.1016/j.elecom.2006.01.010** foi confirmada com metadados da Elsevier e cópia hospedada pela Penn State; a cópia está marcada *Article in Press*, não como versão final. O suplemento oficial da RSC confirmou os métodos completos de **10.1039/c6ta05770e**; a configuração de dois compartimentos com lactato e eletrodos PANI/CP, papel de carbono e feltro não corresponde às famílias. Em **10.1016/j.ese.2023.100251**, corrigiu-se o campo de alimentação de fed_batch para batch e fechou-se a pendência como exclusão. As três triagens novas permanecem pendentes: os resumos não documentam todos os requisitos F1–F6; no DOI 10.1016/j.cej.2019.123335, 154 e 90,4 mW/m² ficam como conflito literal, sem extração ou reconciliação.
+
+As 43 medições de **10.1016/j.bioelechem.2015.05.002** vieram do manuscrito aceito **PMC4894060.1** e ficam todas como contexto. Treze faixas preservam o limite superior no campo de dispersão, identificado como intervalo publicado e não SD/SE; nenhum n foi inferido. Três ressalvas antigas de potência PANI foram atualizadas sem alterar valores, unidades ou dispersões.
+
+As filas stale de **10.1016/j.elecom.2006.01.010**, **10.1039/c6ta05770e** e **10.1016/j.ese.2023.100251** foram removidas de queues, worklist, first_actions e fila_prioritaria. As filas relevantes ficam em 5.728 recover, 32 confirm e 87 methods. A SQLite passou por PRAGMA integrity_check (ok) e foreign_key_check (0 linhas); CSV principal, visão SQLite e painel candidato local têm 1.310 IDs únicos em 185 publicações. O JavaScript do painel candidato passou em node --check.
+
+A [auditoria da etapa 54](MFC-revisao-cobertura-etapa54.csv), o [CSV das 43 medições](MFC-medicoes-etapa54.csv) e o [manifesto de sincronização](etapa54-library-sync.json) guardam fontes, localizadores, versões e ressalvas. Na Biblioteca, SQLite e CSV principal estão nas versões 36 e 19. O item Library do painel continua na v35: o candidato atualizado foi validado localmente, mas a gravação da versão do painel não foi concluída após o erro anterior not_found.
+
+---
+
 ## Atualização da base consultável — 21 de dezembro de 2026, etapa 53
 
 O denominador permanece em **7.599 publicações**. A triagem chegou a **5.504/7.599 (72,43%)**, com quatro novas decisões bibliográficas. Dois corpos integrais foram recuperados por perfis públicos atribuídos a coautores; duas leituras de métodos foram acrescentadas. Não houve novas admissões F1–F6.
