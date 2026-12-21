@@ -1,0 +1,138 @@
+{
+  "stage": 54,
+  "date": "2026-12-21",
+  "repository": "igorbolognani/MFCStudio---Intelligent-UI",
+  "branch": "main",
+  "coverage": {
+    "denominator": 7599,
+    "recovered_bodies": 1969,
+    "confirmed_identity": 1955,
+    "screened": 5507,
+    "triage_percent": 72.4701,
+    "complete_methods": 449,
+    "admitted_F1_F6": 60,
+    "measurement_ids": 1310,
+    "measurement_publications": 185
+  },
+  "stage_delta": {
+    "recovered_bodies": 0,
+    "confirmed_identity": 1,
+    "screened": 3,
+    "complete_methods": 1,
+    "admitted_F1_F6": 0,
+    "measurement_ids": 43,
+    "measurement_publications": 1,
+    "existing_context_measurement_annotations_updated": 3,
+    "pending_F1_F6_cases_closed_as_exclusions": 2
+  },
+  "queue_audit": {
+    "counts_after": {
+      "recover": 5728,
+      "confirm": 32,
+      "methods": 87,
+      "admission": 31,
+      "gaps": 10
+    },
+    "resolved_stale_items": [
+      "10.1016/j.elecom.2006.01.010",
+      "10.1039/c6ta05770e",
+      "10.1016/j.ese.2023.100251"
+    ],
+    "stale_rows_remaining_for_resolved_items": {
+      "queues": 0,
+      "worklist": 0,
+      "first_actions": 0,
+      "fila_prioritaria": 0
+    },
+    "open_recovery_candidate": "10.1016/j.bioelechem.2015.03.009"
+  },
+  "files": [
+    {
+      "name": "MFC-base-atualizada.sqlite",
+      "workspace_size_bytes": 35852288,
+      "workspace_sha256": "1fbd1b221d30564cb3617606346b09b4be9feaf661babd575203728e8ea8c483",
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "file_id": "file_00000000c5648210ae78028ec4c5ac68",
+      "library_version": 36,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "MFC-medicoes-revisadas.csv",
+      "workspace_size_bytes": 981875,
+      "workspace_sha256": "f3d4c18fa552ed56a18dc9231418aaa0d1a3d342def69114930e3ce667f0e10a",
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "file_id": "file_00000000b7d881f490227e041352fcf8",
+      "library_version": 19,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "MFC-progresso.html",
+      "workspace_size_bytes": 6311629,
+      "workspace_sha256": "6d0df0b0911311e5e5e75dea83010793f42df28a12ab16e83b0f74e2dc75f28a",
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "file_id": "file_000000004a88824389034d6678664e44",
+      "library_version": 35,
+      "status": "not_saved",
+      "local_metadata_applied": false,
+      "candidate_inline_javascript": "node --check passed",
+      "failure": "Prior direct replacement returned 404 before action invocation and prepared-upload finalization returned not_found; Library v35 remains current. Stage54 local candidate is validated but unsynchronized."
+    },
+    {
+      "name": "MFC-revisao-cobertura-etapa54.csv",
+      "workspace_size_bytes": 7755,
+      "workspace_sha256": "d459a758bbdb1df6e3201f9ed6c41dd7f542c52d73205867695839be27189bd5",
+      "library_file_id": "libfile_7efc2a18c13481919b7bff654cbfc6be",
+      "file_id": "file_00000000f1ac821095cee2d26a774803",
+      "library_version": 0,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "MFC-medicoes-etapa54.csv",
+      "workspace_size_bytes": 34018,
+      "workspace_sha256": "42c0d86f4236e938cc69f6bba695e02fa3ef354eb6df41f3dc18e40f5e484b07",
+      "library_file_id": "libfile_8e7daa4c73908191a5f70cbd533ca6f1",
+      "file_id": "file_00000000fb308246a3112d64b32718e3",
+      "library_version": 0,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "etapa54-resumo.json",
+      "workspace_size_bytes": 5007,
+      "workspace_sha256": "96fc0dabfdd81964bebdd630f5fc1a0be05c76e0441bcf889d8afc178f830a64",
+      "library_file_id": "libfile_30d8a6c626588191ac546d099d07bf77",
+      "file_id": "file_000000002b1c81f48bd8a9ffd8f4eb81",
+      "library_version": 0,
+      "status": "saved",
+      "local_metadata_applied": true
+    }
+  ],
+  "validation": {
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0,
+    "medicao_rastreada_rows": 975,
+    "sqlite_unified_view_rows": 1310,
+    "main_csv_rows": 1310,
+    "measurement_ids_unique": true,
+    "measurement_publications": 185,
+    "dashboard_candidate_publications": 7599,
+    "dashboard_candidate_measurement_rows": 1310,
+    "dashboard_candidate_unique_measurement_ids": true,
+    "panel_inline_javascript": "node --check passed",
+    "triage_abstract_hashes_recorded_in_audit_csv": 3,
+    "triage_rows_stage54": 3,
+    "publication_audit_rows_stage54": 8,
+    "new_measurement_rows_stage54": 43,
+    "existing_context_measurement_notes_updated": 3,
+    "extraction_quality_rows_stage54": 46
+  },
+  "repository_paths": [
+    "research/conventional-arms/catalog/MFC-revisao-cobertura-etapa54.csv",
+    "research/conventional-arms/catalog/MFC-medicoes-etapa54.csv",
+    "research/conventional-arms/catalog/etapa54-library-sync.json"
+  ],
+  "artifacts_note": "The SQLite, primary measurements CSV, stage audit CSV, stage measurement CSV, and stage summary are saved in Library. MFC-progresso.html is only a local stage54 candidate because the previous Library upload flow returned not_found; the Library item remains v35."
+}
