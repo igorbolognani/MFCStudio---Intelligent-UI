@@ -1,4 +1,27 @@
-## Atualização da base consultável — 21 de dezembro de 2026, etapa 52
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 53
+
+O denominador permanece em **7.599 publicações**. A triagem chegou a **5.504/7.599 (72,43%)**, com quatro novas decisões bibliográficas. Dois corpos integrais foram recuperados por perfis públicos atribuídos a coautores; duas leituras de métodos foram acrescentadas. Não houve novas admissões F1–F6.
+
+| Etapa | Antes | Atual | Ganho |
+|---|---:|---:|---:|
+| Texto recuperado | 1.967 | 1.969 | +2 |
+| Identidade documental confirmada | 1.952 | 1.954 | +2 |
+| Triagem total | 5.500 | 5.504 | +4 |
+| Métodos completos | 446 | 448 | +2 |
+| Admissão F1–F6 | 60 | 60 | +0 |
+| IDs numéricos | 1.259 em 183 artigos | 1.267 em 184 artigos | +8 IDs, +1 artigo |
+
+**Métodos completos.** No artigo 10.1016/j.bioelechem.2011.02.002, o perfil público atribuído ao coautor Gilberto Martins fornece uma cópia cujo título, DOI, autores e páginas correspondem ao registro PubMed. O biossensor de câmara única usa ânodo de papel de carbono, cátodo ao ar de papel de carbono com Pt, Nafion 117 e água residuária doméstica substituída periodicamente. F2 é a configuração mais próxima, mas o artigo não documenta alimentação com acetato nem operação fed-batch. No artigo 10.1016/j.biortech.2009.05.061, a cópia atribuída ao coautor John Greenman descreve três colunas de MFC de 1 L em série hidráulica/recirculação, lixiviado de aterro com 1% de Na₂SO₄ e eletrodos de carbon veil. As configurações e o modo de alimentação não correspondem às referências F1–F6. Ambos foram excluídos; as rotas públicas e a ressalva sobre a versão/licença estão na [auditoria da etapa 53](MFC-revisao-cobertura-etapa53.csv).
+
+**Triagem bibliográfica.** Além do artigo Wiley 10.1002/adsu.201800041, que continua pendente por falta de detalhes da pilha e alimentação, o resumo de 10.1016/j.biteb.2024.101929 fica pendente porque não define a configuração completa do comparador Nafion. O artigo 10.1016/j.cej.2016.08.094 foi excluído das famílias de referência: o resumo descreve glicose, haste de grafite com grânulos de grafite e operação MFC–Fenton para H₂O₂. A revisão 10.1016/j.scitotenv.2022.156691 foi triada como excluída após a confirmação do aviso formal de retratação do editor. Esses casos não aumentam corpo recuperado, identidade de texto integral ou métodos.
+
+**Medições e ressalvas.** Oito linhas novas ficam como contexto e nenhuma como controle comparável. A densidade de corrente do biossensor é 282 ± 23 mA/m² em água residuária (BOD₅ 317 ± 15 mg O₂/L, 22 ± 2 °C, 1,53 ± 0,04 mS/cm, pH 6,9 ± 0,1); a área projetada do ânodo de 9 cm² vem da Tabela 1, mas a fonte não define o significado do “±” nem informa n. Para 10.1155/2014/186016, seis potenciais formais em dois pares redox vieram de CV non-turnover a pH 7, em 0,05 M de tampão fosfato sem meio de cultura, versus SCE: −0,42/−0,35 V a 10 °C, −0,44/−0,37 V a 20 °C e −0,46/−0,39 V a 30 °C. O limiar AND de 180 mW/m² permanece separado do máximo publicado de 1.600 mW/m². F1 continua pendente porque a renovação fed-batch durante os ciclos medidos não está demonstrada. Os valores e localizadores constam em [MFC-medicoes-etapa53.csv](MFC-medicoes-etapa53.csv).
+
+**Filas e estado dos arquivos.** Foram removidas 215 entradas screen obsoletas, resolvidas duas entradas de recuperação após os corpos novos e fechadas quatro entradas recover bloqueadas por alerta editorial; recover fica em 5.729 itens e screen em zero. A SQLite passou por PRAGMA integrity_check e não tem violações de chave estrangeira. SQLite, CSV principal e JSON do painel local têm 1.267 medições únicas em 184 publicações. O JavaScript do painel local passou em node --check, mas o conector não concluiu a gravação do HTML: a Biblioteca mantém MFC-progresso.html na v35. Consulte o [manifesto de sincronização da etapa 53](etapa53-library-sync.json) para versões e esse estado parcial.
+
+---
+
+## Histórico da etapa 52 — 21 de dezembro de 2026
 
 O denominador permanece em **7.599 publicações**; a triagem mantém **5.500/7.599 (72,38%)**. Esta rodada encerrou uma pendência antiga já marcada como exclusão e acrescentou 14 registros numéricos. O artigo já tinha métodos completos e decisão de exclusão, então esses totais permanecem em 446 métodos e 60 admissões.
 
@@ -15,7 +38,7 @@ O denominador permanece em **7.599 publicações**; a triagem mantém **5.500/7.
 
 **Números e qualidade.** A Tabela 5 forneceu sete densidades de corrente mantidas como contexto e sete densidades de potência preservadas como retidas. O método descreve medição em curto-circuito, sem carga externa ou equação de potência. P/I na Tabela 5 implica 8,27–32,90 V, enquanto o texto descreve diferenças de potencial para Ni de cerca de 40–65 mV. A base guarda literalmente as potências em mW/m², sem conversão ou uso na calibração. O rótulo “C = 2 g/L” também foi preservado sem atribuir um significado não declarado.
 
-O catálogo tem agora **1.259 IDs numéricos únicos em 184 publicações**. A base SQLite está íntegra, sem violações de chave estrangeira; o painel contém 7.599 publicações e 1.259 medições, e seu JavaScript passou na checagem de sintaxe. O recibo anterior do XML OA do PMC e seu hash foram mantidos; o XML não foi baixado de novo nesta rodada. A [revisão dos 14 registros da etapa 52](MFC-revisao-metodos-etapa52.csv) e o [manifesto da etapa 52](etapa52-library-sync.json) registram condições, ressalvas, fila e versões.
+O catálogo tinha **1.259 IDs numéricos únicos em 183 publicações**. A contagem anterior de 184 estava incorreta; a recontagem do SQLite, CSV principal e array de medições do painel confirma 183. A base SQLite está íntegra, sem violações de chave estrangeira; o painel contém 7.599 publicações e 1.259 medições, e seu JavaScript passou na checagem de sintaxe. O recibo anterior do XML OA do PMC e seu hash foram mantidos; o XML não foi baixado de novo nesta rodada. A [revisão dos 14 registros da etapa 52](MFC-revisao-metodos-etapa52.csv) e o [manifesto da etapa 52](etapa52-library-sync.json) registram condições, ressalvas, fila e versões.
 
 ---
 
