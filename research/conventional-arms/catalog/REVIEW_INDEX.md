@@ -1,17 +1,23 @@
-## Atualização da base consultável — 21 de dezembro de 2026, etapa 47
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 48
 
-A base SQLite, o painel e o CSV da Biblioteca estão na etapa 47 (versões 27, 29 e 13). O denominador permanece fixo em **7.599 publicações**.
+A base SQLite, o painel e o CSV da Biblioteca estão na etapa 48 (versões 28, 30 e 14). O denominador permanece fixo em **7.599 publicações**.
 
-- **1.961** registros têm corpo de texto marcado; **1.946** têm identidade documental confirmada.
-- **1.981 triagens (26,07%)**; **1.945** delas têm identidade confirmada e **36** triagens históricas ainda aguardam essa confirmação.
-- **431** leituras completas de métodos; **56** publicações admitidas em F1–F6.
-- Para 30% são necessárias 2.280 triagens: faltam **299** pelo total bruto ou **335** entre as triagens com identidade confirmada.
+| Etapa | Antes | Atual | Ganho |
+|---|---:|---:|---:|
+| Texto recuperado | 1.961 | 1.967 | +6 |
+| Identidade documental confirmada | 1.946 | 1.952 | +6 |
+| Triagem total (bibliográfica e documental) | 1.981 | 2.463 | +482 |
+| Métodos completos | 431 | 444 | +13 |
+| Admissão F1–F6 | 56 | 60 | +4 |
+| Registros numéricos | 1.127 | 1.179 | +52 |
 
-A etapa 47 recuperou e confirmou três corpos, acrescentou seis triagens, 41 leituras completas de métodos e duas admissões. O total do CSV passou de 995 para **1.127 medições**. Duas publicações tiveram o texto integral conferido em versões institucionais ou universitárias; os registros mantêm fonte, versão e hash.
+**32,41% na triagem total**. A meta de 30% foi superada no indicador combinado. Há 1.951 triagens com identidade do documento integral confirmada (25,67%), 506 com identidade bibliográfica verificada sem corpo confirmado e seis com identidade pendente. 2.038 decisões estão concluídas e 425 pendentes. Não confundir a triagem bibliográfica baseada em DOI/título e resumo ou tipo documental explícito com leitura integral dos métodos. A identidade documental não foi promovida somente por DOI.
 
-A revisão de qualidade tratou **93 candidatos de medição**: confirmou condição e base para **82**, manteve **11** sem denominador demonstrável e preservou faixas e resultados não escalares como texto. A base também registra duplicações suprimidas, conflito entre localizadores e divergências de fonte sem escolher um valor por inferência. Os registros continuam em contexto e não foram liberados automaticamente para calibração.
+Foram revisados 25 estudos com métodos já lidos, admitidos quatro artigos (cinco braços experimentais, um protocolo reaproveitado), resolvidas cinco exclusões e recuperados seis textos integrais. Quatro suplementos foram consultados na revisão metodológica. O CSV recebeu 52 valores, dos quais 15 foram retidos por conflito de unidade, área de normalização ou condição de carga. A auditoria de 23 medições preexistentes manteve uma pendência de denominador. Uma retratação foi confirmada no aviso DOI 10.1016/j.scitotenv.2026.182127.
 
-**Fonte de verdade: os três arquivos atuais da Biblioteca.** Os PSV e o coverage.json versionados abaixo ainda são um snapshot anterior do repositório; esses números históricos não devem ser somados aos números atuais. O [delta auditável da etapa 47](etapa47-library-sync.json) registra atualização, hashes e ressalvas.
+A busca de metadados em lotes é retomável, com registro por DOI e sem promoção automática de estados: [script de descoberta bibliográfica](catalog_batch_metadata.py). Um lote com evidências repetidas incompatíveis entre DOIs (100 registros) foi mantido fora das contagens até correção. Os registros de acesso e a qualidade numérica permanecem auditáveis no SQLite.
+
+**Fonte de verdade: os três arquivos atuais da Biblioteca.** Os PSV e coverage.json versionados abaixo ainda são um snapshot anterior do repositório e não devem ser somados aos resultados atuais. O [delta auditável da etapa 48](etapa48-library-sync.json) registra números, hashes, delimitações e versões.
 
 ## Snapshot anterior do repositório — 18 de dezembro de 2026
 
@@ -44,11 +50,9 @@ No [controle de Pt/C](https://doi.org/10.3389/fchem.2023.1273161), a Tabela 1 da
 
 Em [Ul et al.](https://doi.org/10.1002/jctb.7357), a Tabela 3 informa 7,0 mA e 480 mW para a escova de carbono. Se o máximo de corrente ocorrer com o resistor de 10 Ω do método, a potência calculada é (0,007 A)² × 10 Ω = 0,00049 W = 0,49 mW. A fonte continua registrada com sua unidade. A revisão deve verificar a escala e se os picos pertencem à mesma condição.
 
-## Próximas filas — fonte SQLite da etapa 47
+## Próximas filas — fonte SQLite da etapa 48
 
-Há **5.638 publicações sem corpo de texto marcado**; **1.068** têm rota aberta indicada, ainda sem arquivo verificável. A fila priorizada contém 5.630 recuperações, 15 confirmações de identidade/corpo, 135 leituras completas de métodos, 36 verificações de admissão e 17 lacunas de dados.
-
-Não há publicação com corpo e identidade já confirmados esperando triagem inicial. As 36 triagens históricas sem identidade continuam visíveis em fila própria. A meta de 30% está a 299 triagens brutas ou 335 triagens confirmadas.
+Há **5.632 publicações sem corpo de texto marcado**; 1.062 têm rota aberta indicada. Fila atual (chaves distintas): 5.402 recuperações, 15 confirmações de corpo/identidade, 124 leituras de métodos, 27 verificações de admissão e 21 lacunas de controles. A triagem bibliográfica preliminar orienta as recuperações de estudos primários; não significa métodos lidos. Um artigo histórico admitido ainda requer recuperação do corpo. Uma nova retratação foi confirmada e retirada das filas ativas.
 
 ## Reutilização dos dados
 
