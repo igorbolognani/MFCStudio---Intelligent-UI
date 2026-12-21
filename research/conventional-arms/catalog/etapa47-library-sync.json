@@ -1,0 +1,78 @@
+{
+  "stage": 47,
+  "date": "2026-12-21",
+  "catalog_denominator": 7599,
+  "library_versions": {
+    "sqlite": 27,
+    "html": 29,
+    "csv": 13
+  },
+  "files": {
+    "MFC-base-atualizada.sqlite": {
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "sha256": "92c05e0c9a776e256140a987a0316b5d9151aca966cf6f19bd069e87c83d29f4",
+      "bytes": 20242432
+    },
+    "MFC-progresso.html": {
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "sha256": "7f339970f25e19b2d2038d26c0c0433f87f732c9e732c915547cbb5befc58722",
+      "bytes": 4736890
+    },
+    "MFC-medicoes-revisadas.csv": {
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "sha256": "685e2e6dcbc642b2a23344645bdbe8fb2fcd585b57678ce5e6dd0585e5936ac6",
+      "bytes": 837292
+    }
+  },
+  "coverage": {
+    "publications": 7599,
+    "bodies_marked_recovered": 1961,
+    "identities_confirmed": 1946,
+    "triaged": 1981,
+    "triaged_with_confirmed_identity": 1945,
+    "historical_triage_without_confirmed_identity": 36,
+    "methods_complete": 431,
+    "admitted_f1_f6": 56,
+    "triage_percent": 26.0692,
+    "remaining_to_30_percent_raw": 299,
+    "remaining_to_30_percent_identity_confirmed": 335
+  },
+  "delta_from_stage46": {
+    "bodies": 3,
+    "identities": 3,
+    "triages": 6,
+    "methods": 41,
+    "admissions": 2,
+    "measurement_rows": 132
+  },
+  "measurements": {
+    "csv_rows_total": 1127,
+    "repair_candidates_reviewed": 93,
+    "condition_and_base_verified": 82,
+    "base_not_reported_or_ambiguous": 11,
+    "non_scalar_values_preserved_as_text": 14,
+    "duplicate_rows_suppressed": 2,
+    "same_locator_conflict_preserved": 1,
+    "automatic_model_calibration": false
+  },
+  "new_full_texts": [
+    {
+      "doi": "10.1016/j.biortech.2020.123313",
+      "version": "institutional accepted manuscript",
+      "sha256": "0468b08e48d779f968c5b94cb91553d6ace5dca93577f9908f9c6fd56a16150a",
+      "use": "full Methods and Results read; outside F1–F6"
+    },
+    {
+      "doi": "10.1016/j.jpowsour.2024.235257",
+      "version": "published article reproduced in university thesis",
+      "sha256": "e033d65d446ed3e97751e080ff276109b4d5a8eb2374b7b2054d7b861d4bccbb",
+      "use": "full Methods and Results read; outside F1–F6"
+    }
+  ],
+  "limitations": [
+    "The 36 historical triages without confirmed identity remain in the raw triage count and are shown separately.",
+    "The 11 measurements without an explicit or unambiguous normalization base remain out of the verified numeric extraction.",
+    "Non-scalar ranges and qualitative values remain in the extraction-quality ledger and are not coerced into numeric points.",
+    "The repository PSV and coverage.json snapshots remain older than the current Library files; this sync record does not claim they are refreshed."
+  ]
+}
