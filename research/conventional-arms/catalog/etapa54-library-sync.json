@@ -72,12 +72,11 @@
       "workspace_size_bytes": 6311629,
       "workspace_sha256": "6d0df0b0911311e5e5e75dea83010793f42df28a12ab16e83b0f74e2dc75f28a",
       "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
-      "file_id": "file_000000004a88824389034d6678664e44",
-      "library_version": 35,
-      "status": "not_saved",
-      "local_metadata_applied": false,
-      "candidate_inline_javascript": "node --check passed",
-      "failure": "Prior direct replacement returned 404 before action invocation and prepared-upload finalization returned not_found; Library v35 remains current. Stage54 local candidate is validated but unsynchronized."
+      "file_id": "file_00000000786c8246b5e1d600a3e74934",
+      "library_version": 36,
+      "status": "saved",
+      "local_metadata_applied": true,
+      "candidate_inline_javascript": "node --check passed"
     },
     {
       "name": "MFC-revisao-cobertura-etapa54.csv",
@@ -101,11 +100,11 @@
     },
     {
       "name": "etapa54-resumo.json",
-      "workspace_size_bytes": 5007,
-      "workspace_sha256": "96fc0dabfdd81964bebdd630f5fc1a0be05c76e0441bcf889d8afc178f830a64",
+      "workspace_size_bytes": 5148,
+      "workspace_sha256": "f9d793635567592335319be9956e3b4c2066ff6520f91dc0b6da848352fddb22",
       "library_file_id": "libfile_30d8a6c626588191ac546d099d07bf77",
-      "file_id": "file_000000002b1c81f48bd8a9ffd8f4eb81",
-      "library_version": 0,
+      "file_id": "file_0000000004248210b19056b588cb2655",
+      "library_version": 1,
       "status": "saved",
       "local_metadata_applied": true
     }
@@ -134,5 +133,5 @@
     "research/conventional-arms/catalog/MFC-medicoes-etapa54.csv",
     "research/conventional-arms/catalog/etapa54-library-sync.json"
   ],
-  "artifacts_note": "The SQLite, primary measurements CSV, stage audit CSV, stage measurement CSV, and stage summary are saved in Library. MFC-progresso.html is only a local stage54 candidate because the previous Library upload flow returned not_found; the Library item remains v35."
+  "artifacts_note": "SQLite, primary measurements CSV, progress panel, stage audit CSV, stage measurement CSV, and stage summary are saved in Library. The dashboard panel is synchronized as version 36."
 }
