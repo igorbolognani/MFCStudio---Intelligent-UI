@@ -15,9 +15,9 @@ A identidade de **10.1016/j.elecom.2006.01.010** foi confirmada com metadados da
 
 As 43 medições de **10.1016/j.bioelechem.2015.05.002** vieram do manuscrito aceito **PMC4894060.1** e ficam todas como contexto. Treze faixas preservam o limite superior no campo de dispersão, identificado como intervalo publicado e não SD/SE; nenhum n foi inferido. Três ressalvas antigas de potência PANI foram atualizadas sem alterar valores, unidades ou dispersões.
 
-As filas stale de **10.1016/j.elecom.2006.01.010**, **10.1039/c6ta05770e** e **10.1016/j.ese.2023.100251** foram removidas de queues, worklist, first_actions e fila_prioritaria. As filas relevantes ficam em 5.728 recover, 32 confirm e 87 methods. A SQLite passou por PRAGMA integrity_check (ok) e foreign_key_check (0 linhas); CSV principal, visão SQLite e painel candidato local têm 1.310 IDs únicos em 185 publicações. O JavaScript do painel candidato passou em node --check.
+As filas stale de **10.1016/j.elecom.2006.01.010**, **10.1039/c6ta05770e** e **10.1016/j.ese.2023.100251** foram removidas de queues, worklist, first_actions e fila_prioritaria. As filas relevantes ficam em 5.728 recover, 32 confirm e 87 methods. A SQLite passou por PRAGMA integrity_check (ok) e foreign_key_check (0 linhas); CSV principal, visão SQLite e painel sincronizado têm 1.310 IDs únicos em 185 publicações. O JavaScript embutido passou em node --check.
 
-A [auditoria da etapa 54](MFC-revisao-cobertura-etapa54.csv), o [CSV das 43 medições](MFC-medicoes-etapa54.csv) e o [manifesto de sincronização](etapa54-library-sync.json) guardam fontes, localizadores, versões e ressalvas. Na Biblioteca, SQLite e CSV principal estão nas versões 36 e 19. O item Library do painel continua na v35: o candidato atualizado foi validado localmente, mas a gravação da versão do painel não foi concluída após o erro anterior not_found.
+A [auditoria da etapa 54](MFC-revisao-cobertura-etapa54.csv), o [CSV das 43 medições](MFC-medicoes-etapa54.csv) e o [manifesto de sincronização](etapa54-library-sync.json) guardam fontes, localizadores, versões e ressalvas. Na Biblioteca, SQLite, CSV principal e painel estão sincronizados nas versões 36, 19 e 36; os três artefatos da etapa também estão salvos.
 
 ---
 
