@@ -1,0 +1,110 @@
+{
+  "stage": 53,
+  "date": "2026-12-21",
+  "repository": "igorbolognani/MFCStudio---Intelligent-UI",
+  "branch": "main",
+  "coverage": {
+    "denominator": 7599,
+    "recovered_bodies": 1969,
+    "confirmed_identity": 1954,
+    "screened": 5504,
+    "triage_percent": 72.4306,
+    "complete_methods": 448,
+    "admitted_F1_F6": 60,
+    "measurement_ids": 1267,
+    "measurement_publications": 184
+  },
+  "queue_audit": {
+    "screen_after": 0,
+    "screen_stale_removed": 215,
+    "recover_after_editorial_cleanup": 5729,
+    "editorial_gated_recover_rows_closed": 4
+  },
+  "files": [
+    {
+      "name": "MFC-base-atualizada.sqlite",
+      "workspace_size_bytes": 35721216,
+      "workspace_sha256": "6813196ba6f7d5b2ae350c3a54343a55b2e79bdc1f475691410f634476ae1edd",
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "file_id": "file_000000004bf08210ad4a234f8cadb2f3",
+      "library_version": 35,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "MFC-progresso.html",
+      "workspace_size_bytes": 6264295,
+      "workspace_sha256": "b3a39f023992f19d08ec98b46de02dc7bc2a703e5da7c79175234d743aeb9218",
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "file_id": "file_000000004a88824389034d6678664e44",
+      "library_version": 35,
+      "status": "not_saved",
+      "local_metadata_applied": false,
+      "failure": "Direct replacement returned 404 before action invocation; prepared upload finalization returned not_found. The existing Library version 35 remains current."
+    },
+    {
+      "name": "MFC-medicoes-revisadas.csv",
+      "workspace_size_bytes": 937190,
+      "workspace_sha256": "bbae2985364e3eb29ecbeaf442b12302a571e08f40ca8191cf439d3171dce115",
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "file_id": "file_00000000465081f4abdfac34a63c5d10",
+      "library_version": 18,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "etapa52-resumo.json",
+      "workspace_size_bytes": 2295,
+      "workspace_sha256": "7ce48016a32ca71ec43993405e40583358c245a37ab6952736feb9f8b62c9b30",
+      "library_file_id": "libfile_6eb418e892208191947817b37c314b10",
+      "file_id": "file_0000000024a88210b559ec271bf2223a",
+      "library_version": 1,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "MFC-revisao-cobertura-etapa53.csv",
+      "workspace_size_bytes": 8205,
+      "workspace_sha256": "d71925158b466ac2afeb7a08fccaa408aa8fbfb552354a077b1b5dd42319c8d6",
+      "library_file_id": "libfile_f192c2ec12608191ab58ba7dca591b23",
+      "file_id": "file_00000000c8c081f483ffa055cf45c482",
+      "library_version": 0,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "MFC-medicoes-etapa53.csv",
+      "workspace_size_bytes": 6422,
+      "workspace_sha256": "e10822b90db79a5a7b4e5e9426a31b44664c1a8662790b60dd1172d27f58a701",
+      "library_file_id": "libfile_dc0aecaccb8c8191bd2d41eee897e353",
+      "file_id": "file_00000000da50824396daa6d551014407",
+      "library_version": 0,
+      "status": "saved",
+      "local_metadata_applied": true
+    },
+    {
+      "name": "etapa53-resumo.json",
+      "workspace_size_bytes": 6225,
+      "workspace_sha256": "dea724a7249b6dd05410e088e2fca1e9b9fda828632aa9361698e279547f7bd7",
+      "library_file_id": "libfile_9e7257042d9c8191b3136c74cf0c547a",
+      "file_id": "file_000000004a2881f4abc8338358683888",
+      "library_version": 0,
+      "status": "saved",
+      "local_metadata_applied": true
+    }
+  ],
+  "validation": {
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0,
+    "measurement_csv_rows": 1267,
+    "measurement_ids_unique": true,
+    "measurement_publications": 184,
+    "dashboard_candidate_inline_javascript": "node --check passed locally; candidate not synchronized to Library",
+    "dashboard_library_status": "version 35 remains current; no stage53 replacement was completed"
+  },
+  "repository_paths": [
+    "research/conventional-arms/catalog/MFC-revisao-cobertura-etapa53.csv",
+    "research/conventional-arms/catalog/MFC-medicoes-etapa53.csv",
+    "research/conventional-arms/catalog/etapa53-library-sync.json"
+  ]
+}
