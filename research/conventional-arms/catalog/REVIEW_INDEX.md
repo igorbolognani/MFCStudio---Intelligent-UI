@@ -1,4 +1,25 @@
-## Atualização da base consultável — 21 de dezembro de 2026, etapa 51
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 52
+
+O denominador permanece em **7.599 publicações**; a triagem mantém **5.500/7.599 (72,38%)**. Esta rodada encerrou uma pendência antiga já marcada como exclusão e acrescentou 14 registros numéricos. O artigo já tinha métodos completos e decisão de exclusão, então esses totais permanecem em 446 métodos e 60 admissões.
+
+| Etapa | Antes | Atual | Ganho |
+|---|---:|---:|---:|
+| Texto recuperado | 1.967 | 1.967 | +0 |
+| Identidade documental confirmada | 1.952 | 1.952 | +0 |
+| Triagem total | 5.500 | 5.500 | +0 |
+| Métodos completos | 446 | 446 | +0 |
+| Admissão F1–F6 | 60 | 60 | +0 |
+| Registros numéricos | 1.245 | 1.259 | +14 |
+
+**Fila e decisão — DOI 10.1021/acsomega.9b04451.** A releitura do texto integral da [ACS](https://pubs.acs.org/doi/10.1021/acsomega.9b04451) confirma dois compartimentos separados por ponte salina, levedura/glicose no compartimento anódico, água com NaCl 0,4 N no catódico e placas de Ni, aço inoxidável, latão e grafite. O estudo não contém as montagens convencionais F1–F6: F1–F5 são sistemas de um domínio com materiais/aceitadores diferentes; F6 requer ferricianeto, acetato, feltro de carbono, cátodo de carbono sem catalisador e fed-batch. O registro de leitura foi encerrado como concluído e a exclusão de admissão foi mantida.
+
+**Números e qualidade.** A Tabela 5 forneceu sete densidades de corrente mantidas como contexto e sete densidades de potência preservadas como retidas. O método descreve medição em curto-circuito, sem carga externa ou equação de potência. P/I na Tabela 5 implica 8,27–32,90 V, enquanto o texto descreve diferenças de potencial para Ni de cerca de 40–65 mV. A base guarda literalmente as potências em mW/m², sem conversão ou uso na calibração. O rótulo “C = 2 g/L” também foi preservado sem atribuir um significado não declarado.
+
+O catálogo tem agora **1.259 IDs numéricos únicos em 184 publicações**. A base SQLite está íntegra, sem violações de chave estrangeira; o painel contém 7.599 publicações e 1.259 medições, e seu JavaScript passou na checagem de sintaxe. O recibo anterior do XML OA do PMC e seu hash foram mantidos; o XML não foi baixado de novo nesta rodada. A [revisão dos 14 registros da etapa 52](MFC-revisao-metodos-etapa52.csv) e o [manifesto da etapa 52](etapa52-library-sync.json) registram condições, ressalvas, fila e versões.
+
+---
+
+## Histórico da etapa 51 — 21 de dezembro de 2026
 
 O denominador permanece fixo em **7.599 publicações**. A triagem segue em **5.500/7.599 (72,38%)**. A revisão deste ciclo conferiu novamente os métodos de um candidato F6 já contado como leitura completa; por isso, o total de métodos permanece em 446. Nenhuma publicação foi admitida nesta etapa.
 

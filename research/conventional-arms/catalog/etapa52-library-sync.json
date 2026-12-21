@@ -1,0 +1,103 @@
+{
+  "stage": 52,
+  "date": "2026-12-21",
+  "repository": "igorbolognani/MFCStudio---Intelligent-UI",
+  "branch": "main",
+  "denominator": 7599,
+  "coverage_before": {
+    "recovered_bodies": 1967,
+    "confirmed_identity": 1952,
+    "screened": 5500,
+    "methods": 446,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1245
+  },
+  "coverage_after": {
+    "recovered_bodies": 1967,
+    "confirmed_identity": 1952,
+    "screened": 5500,
+    "methods": 446,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1259
+  },
+  "changes": {
+    "methods_count_delta": 0,
+    "full_methods_records_rechecked": 1,
+    "new_F1_F6_admissions": 0,
+    "new_numeric_rows": 14,
+    "context_rows": 7,
+    "held_rows": 7,
+    "resolved_queue_items": 1,
+    "screening_percent": 72.38,
+    "decision": "10.1021/acsomega.9b04451 remains excluded from F1–F6 and its stale queue item is marked concluded; seven Table 5 power-density values held for an unresolved measurement-method/unit inconsistency."
+  },
+  "power_quality": {
+    "P_over_I_implied_voltage_V": [
+      12.853,
+      21.3,
+      32.899,
+      8.304,
+      14.7,
+      8.274,
+      23.06
+    ],
+    "article_voltage_differences": "about 40 mV without aeration and up to 65 mV with aeration for Ni",
+    "method_issue": "short-circuit method; no external resistance or power equation stated",
+    "decision": "preserve values literally; do not convert/calibrate"
+  },
+  "source": {
+    "doi": "10.1021/acsomega.9b04451",
+    "pmcid": "PMC7226866",
+    "publisher_url": "https://pubs.acs.org/doi/10.1021/acsomega.9b04451",
+    "registered_PMC_OA_XML_sha256": "e7124a30e1cec56abffb5d3551bf456493c69e52bd8c918ca6f0cce5bcbe47f1",
+    "local_xml_materialized_this_pass": false
+  },
+  "quality": {
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0,
+    "measurement_csv_rows": 1259,
+    "unique_measurement_ids": true,
+    "dashboard_rows": {
+      "publications": 7599,
+      "measurements": 1259
+    },
+    "panel_inline_javascript": "node --check passed"
+  },
+  "library_artifacts": {
+    "MFC-base-atualizada.sqlite": {
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "file_id": "file_00000000a27c8210a835568e7d219ea8",
+      "version": 34,
+      "size_bytes": 35684352,
+      "sha256": "e15a2fa1dc5f5ccdd50673e7336c4c15dde92839be70704d00700f6cd66c5678"
+    },
+    "MFC-progresso.html": {
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "file_id": "file_000000004a88824389034d6678664e44",
+      "version": 35,
+      "size_bytes": 6253100,
+      "sha256": "0cdcd516a4ba1c102a3497ff9f1a7d311d19deb17973b21967a73d4ca1b1ce73"
+    },
+    "MFC-medicoes-revisadas.csv": {
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "file_id": "file_00000000fd48821082f837925de675dc",
+      "version": 17,
+      "size_bytes": 930594,
+      "sha256": "e958aa161dfd303e4f5b2698c5b6a8017c7fef5a1b27eea6620ada7d306eae86"
+    },
+    "MFC-revisao-metodos-etapa52.csv": {
+      "library_file_id": "libfile_3ea42beaf1d08191b74459ce091a0cbb",
+      "file_id": "file_00000000b43c821084d60631f810ea14",
+      "version": 0,
+      "size_bytes": 7069,
+      "sha256": "ead4ff1a0306a59dee1c94a553ada112a97ed1ee03af67da0d85cb5c267736cb"
+    },
+    "etapa52-resumo.json": {
+      "library_file_id": "libfile_6eb418e892208191947817b37c314b10",
+      "file_id": "file_00000000b14881f48753dc20d76444c9",
+      "version": 0,
+      "size_bytes": 1713,
+      "sha256": "467df3b0259a2b69470d406f5e17e9fe995528390096ea616666d89303966618"
+    }
+  }
+}
