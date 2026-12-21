@@ -1,4 +1,25 @@
-## Atualização da base consultável — 21 de dezembro de 2026, etapa 49
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 50
+
+O denominador permanece fixo em **7.599 publicações**. A triagem bibliográfica segue em **5.500/7.599 (72,38%)**, 940 acima da meta de 60%. Nesta etapa, quatro registros foram revisados documentalmente; dois métodos MFC foram lidos no suplemento oficial do editor e acrescentados à base.
+
+| Etapa | Antes | Atual | Ganho |
+|---|---:|---:|---:|
+| Texto recuperado | 1.967 | 1.967 | +0 |
+| Identidade documental confirmada | 1.952 | 1.952 | +0 |
+| Triagem total | 5.500 | 5.500 | +0 |
+| Métodos completos | 444 | 446 | +2 |
+| Admissão F1–F6 | 60 | 60 | +0 |
+| Registros numéricos | 1.179 | 1.223 | +44 |
+
+**Resultados metodológicos.** Em DOI 10.1039/d5sc00944h, o suplemento §6 descreve MFC single-chamber de 28 mL, ânodo de carbon cloth e comparador Pt/C. O Pt/C é candidato F1, ainda pendente: o método informa efluente municipal + meio neutro, enquanto a definição de COD cita wastewater sintético baseado em acetato; o protocolo fed-batch e a exposição a ar ambiente não estão explícitos. Em DOI 10.1002/cbic.70477, o suplemento confirma célula de dois domínios com membrana PFSA, eletrodos de grafite, ferricianeto e lactato; nenhuma família F1–F6 corresponde. A fonte imprime “150 kW” e “680 kW to 3 kW” para cargas resistivas; esses valores ficaram textuais, sem conversão presumida para ohms.
+
+**Dados numéricos e qualidade.** As 44 linhas novas são de contexto e não calibram controles: oito resultados do estudo 10.1039/d5sc00944h e 36 valores das Tabelas 1–2 do preprint 10.21203/rs.3.rs-2959021/v1. O CSV e a base agora têm 1.223 identificadores numéricos únicos, distribuídos por 182 publicações. Dois valores de corrente/potência da Tabela 1 foram retidos por conflito com §3.3; os demais mantêm unidade, condição, localizador e versão da fonte.
+
+A leitura de métodos do preprint v1 10.21203/rs.3.rs-2959021/v1 continua fora da contagem completa: o próprio documento informa que os Apêndices A–C não estão disponíveis. O PDF do preprint de 10.1007/s11356-022-22467-1 foi lido, mas seus métodos não foram atribuídos ao DOI final sem vínculo formal entre versões. Nenhum novo braço F1–F6 foi admitido.
+
+A base SQLite passou pela verificação de integridade e não tem violações de chave estrangeira. O painel reflete 446 métodos e 1.223 linhas numéricas; o JavaScript embutido passou pela checagem de sintaxe. O [manifesto da etapa 50](etapa50-library-sync.json) registra versões e hashes da Biblioteca, e o [CSV de revisão metodológica](etapa50-methods-review.csv) lista os quatro documentos, o escopo contado e as lacunas.
+
+## Histórico da etapa 49 — 21 de dezembro de 2026
 
 O denominador continua fixo em **7.599 publicações**. A etapa 49 verificou seis filas PubMed e atualizou a base SQLite e o painel salvos na Biblioteca.
 
@@ -17,7 +38,8 @@ A comparação de títulos decodifica entidades HTML antes de retirar marcaçõe
 
 Texto integral, métodos completos, admissões e medições mantêm contagens próprias. Esta execução não acrescentou corpos recuperados, leituras de métodos, admissões F1–F6 ou linhas numéricas. O CSV de medições permanece na versão 14, com 1.179 linhas; um CSV bibliográfico separado registra os 3.123 registros dos seis lotes e seus resultados de conferência.
 
-Os artefatos atuais da Biblioteca estão na [auditoria da etapa 49](etapa49-library-sync.json), que registra hashes, versões, critérios e pendências. O CSV bibliográfico separado permanece na Biblioteca junto à base e ao painel. Os PSV versionados e `coverage.json` abaixo são snapshots anteriores do repositório; não devem ser somados aos resultados atuais.
+Na conclusão da etapa 49, os artefatos da Biblioteca estavam na [auditoria da etapa 49](etapa49-library-sync.json), que registra hashes, versões, critérios e pendências. O CSV bibliográfico separado permanece na Biblioteca junto à base e ao painel. Os PSV versionados e `coverage.json` abaixo são snapshots anteriores do repositório; não devem ser somados aos resultados atuais.
+
 ## Snapshot anterior do repositório — 18 de dezembro de 2026
 
 O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
