@@ -17,7 +17,7 @@ A comparação de títulos decodifica entidades HTML antes de retirar marcaçõe
 
 Texto integral, métodos completos, admissões e medições mantêm contagens próprias. Esta execução não acrescentou corpos recuperados, leituras de métodos, admissões F1–F6 ou linhas numéricas. O CSV de medições permanece na versão 14, com 1.179 linhas; um CSV bibliográfico separado registra os 3.123 registros dos seis lotes e seus resultados de conferência.
 
-Os artefatos atuais da Biblioteca estão na [auditoria da etapa 49](etapa49-library-sync.json), que registra hashes, versões, critérios e pendências. O [CSV bibliográfico da etapa 49](../../../) permanece na Biblioteca junto à base e ao painel. Os PSV versionados e `coverage.json` abaixo são snapshots anteriores do repositório; não devem ser somados aos resultados atuais.
+Os artefatos atuais da Biblioteca estão na [auditoria da etapa 49](etapa49-library-sync.json), que registra hashes, versões, critérios e pendências. O CSV bibliográfico separado permanece na Biblioteca junto à base e ao painel. Os PSV versionados e `coverage.json` abaixo são snapshots anteriores do repositório; não devem ser somados aos resultados atuais.
 ## Snapshot anterior do repositório — 18 de dezembro de 2026
 
 O catálogo tem **7.599 publicações distintas**. Os cinco indicadores medem aspectos diferentes do acervo. Uma leitura anterior pode estar documentada mesmo que o arquivo ainda precise ser recuperado de novo.
