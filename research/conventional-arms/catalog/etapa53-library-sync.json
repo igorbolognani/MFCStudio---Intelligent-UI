@@ -18,7 +18,10 @@
     "screen_after": 0,
     "screen_stale_removed": 215,
     "recover_after_editorial_cleanup": 5729,
-    "editorial_gated_recover_rows_closed": 4
+    "editorial_gated_recover_rows_closed": 4,
+    "recover_rows_marked_documented_integral": 111,
+    "recover_rows_marked_methods_complete": 19,
+    "worklist_caution": "The recover queue still contains rows whose publication state already says documented_integral or methods=1. Filter by current document/method state and active route before selecting future work."
   },
   "files": [
     {
