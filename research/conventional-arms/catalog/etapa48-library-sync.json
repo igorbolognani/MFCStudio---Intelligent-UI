@@ -1,0 +1,294 @@
+{
+  "admission": [
+    [
+      "admit",
+      4
+    ],
+    [
+      "exclude",
+      5
+    ],
+    [
+      "pending",
+      16
+    ]
+  ],
+  "before": [
+    7599,
+    1961,
+    1946,
+    1981,
+    431,
+    56
+  ],
+  "bibliographic": [
+    [
+      "bibliographic100c",
+      "exclude",
+      1,
+      91
+    ],
+    [
+      "bibliographic100c",
+      "pending",
+      0,
+      4
+    ],
+    [
+      "bibliographic100c",
+      "pending",
+      1,
+      5
+    ],
+    [
+      "bibliographic50",
+      "exclude",
+      1,
+      47
+    ],
+    [
+      "bibliographic50",
+      "pending",
+      0,
+      1
+    ],
+    [
+      "bibliographic50",
+      "pending",
+      1,
+      2
+    ],
+    [
+      "bibliographic50b",
+      "exclude",
+      1,
+      50
+    ],
+    [
+      "triage_mfc100",
+      "exclude",
+      1,
+      12
+    ],
+    [
+      "triage_mfc100",
+      "pending",
+      1,
+      88
+    ],
+    [
+      "triage_mfc100b",
+      "exclude",
+      0,
+      13
+    ],
+    [
+      "triage_mfc100b",
+      "pending",
+      0,
+      87
+    ],
+    [
+      "triage_mfc100c",
+      "exclude",
+      1,
+      15
+    ],
+    [
+      "triage_mfc100c",
+      "pending",
+      0,
+      32
+    ],
+    [
+      "triage_mfc100c",
+      "pending",
+      1,
+      53
+    ],
+    [
+      "triage_pmid100",
+      "exclude",
+      1,
+      5
+    ],
+    [
+      "triage_pmid100",
+      "pending",
+      1,
+      95
+    ],
+    [
+      "triage_root15",
+      "exclude",
+      1,
+      1
+    ],
+    [
+      "triage_root15",
+      "pending",
+      1,
+      14
+    ]
+  ],
+  "coverage": [
+    7599,
+    1967,
+    1952,
+    2463,
+    444,
+    60
+  ],
+  "detail": [
+    7599,
+    2463,
+    425,
+    2038,
+    0,
+    5122,
+    444,
+    60,
+    1
+  ],
+  "identity": [
+    [
+      "unresolved",
+      6
+    ],
+    [
+      "verified_bibliographic",
+      30
+    ]
+  ],
+  "measurements": 1179,
+  "new_measurements": [
+    "R48-JGEB-OCV",
+    "R48-MET-9533e4ef456253",
+    "R48-MET-9e09b84af1bb50",
+    "R48-MET-b5035c4d1b2d58",
+    "R48-MET-767e2cc38830e2",
+    "R48-MET-9ee0cec50c7795",
+    "R48-MET-15821425bd630a",
+    "R48-MET-3ae2a69a8ae0af",
+    "R48-MET-8d6c4444cedfe5",
+    "R48-MET-84f0bcd2683960",
+    "R48-MET-aa4305291d3de2",
+    "R48-MET-a2b3dca6ae3159",
+    "R48-MET-3ec79e3a0864c0",
+    "R48-MET-438921a9a0ff9a",
+    "R48-MET-061f71c1dcfd57",
+    "R48-MET-1b6bc54c3c01b2",
+    "R48-MET-cbcea335f390ea",
+    "R48-MET-2575050c277e24",
+    "R48-MET-7aa7d45e9641cd",
+    "R48-MET-8525ce9feaac81",
+    "R48-MET-7fc4f861eabce1",
+    "R48-MET-b1f3afb4e79fc6",
+    "R48-MET-5e4cd5e28cc550",
+    "R48-MET-0f8cc8a490f912",
+    "R48-MET-1e0b9dcfefe90e",
+    "R48-MET-75037181cf401a",
+    "R48-MET-c3762c6543cc28",
+    "R48-MET-164f39005d487b",
+    "R48-MET-427f5b3a34df0e",
+    "R48-MET-297f985de42db9",
+    "R48-MET-cfe0cc91483900",
+    "R48-MET-56d91fc7fa36db",
+    "R48-MET-a5c28892b4b6ac",
+    "R48-MET-201629ce6517bf",
+    "R48-MET-84cebe27dfd2d8",
+    "R48-MET-9b1024b5c36655",
+    "R48-MET-bca4ef9f7b9c85",
+    "R48-MET-241cf06d565846",
+    "R48-MET-5e47fa5a6a73c6",
+    "R48-MET-20d2ef44a7a633",
+    "R48-MET-ec24fbd76699e3",
+    "R48-MET-232313513e5081",
+    "R48-MET-f349bd3f2b1b06",
+    "R48-MET-49149da81ca1fc",
+    "R48-MET-32f1ed257f4a90",
+    "R48-MET-f8e3f0105fb576",
+    "R48-MET-a6f4182c4750a8",
+    "R48-MET-059513eec37d9a",
+    "R48-MET-2c77ad1f5b058e",
+    "R48-MET-515cb835698e75",
+    "R48-MET-9a798c4a86ed2a",
+    "R48-MET-a4c30e780dabc1"
+  ],
+  "newdocs": {
+    "10.1016/j.bioelechem.2023.108597": "ace9ca79a9d004b86a0b75446ddd921e7883273268e00f7263a3aa8a6b56e45d",
+    "10.1016/j.jenvman.2024.121514": "bb9253962fdb2d9c3358ec4c9d4ffa0248091f7f0774081f1e0849d6afb3aa7f",
+    "10.1109/access.2026.3716579": "e00cb964496974ce78a44203c940cc304a1a861ca781a3c906451588bfb7b8fc",
+    "10.55041/ijsrem62606": "c5438d8be74512aee23c03b996d411d10856c8b12e7647c0c422bcfbead68ff3",
+    "10.55041/ijsrem63827": "549a2e5c44240f773a04de164815d7b0c9d4727d310c45d8fafc553cefe366bd",
+    "10.82547/bajopmas/nkan3256": "b037a1b689e4f8c7223e1ddb36142dada4fba3b6ff8e19f89a9b3418f16b243a"
+  },
+  "strict_and_bibliographic": [
+    7599,
+    2463,
+    1951,
+    506,
+    6
+  ],
+  "files": [
+    {
+      "name": "MFC-base-atualizada.sqlite",
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "version": 28,
+      "size_bytes": 22691840,
+      "sha256": "46e3d7b368ab6b072476b5f6b0620366de0e262d93d9cd70b96dd189ce0aeaca"
+    },
+    {
+      "name": "MFC-medicoes-revisadas.csv",
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "version": 14,
+      "size_bytes": 877083,
+      "sha256": "e64a2cab831c9ae89854b296ca2eb059aca09dc95db64a066d5ed9b8fd92b9ba"
+    },
+    {
+      "name": "MFC-progresso.html",
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "version": 30,
+      "size_bytes": 5074337,
+      "sha256": "dfd94056063de520d2b5b9730df30ecc190f8b5449f65c24ea192ec74c284c03"
+    }
+  ],
+  "denominator": 7599,
+  "stage": 48,
+  "verified_at": "2026-12-21",
+  "coverage_definition": {
+    "screened": "includes documented bibliographic type/abstract screening and full-document review; pending is not final eligibility",
+    "confirmed": "body and identity of full document",
+    "bibliographic_identity": "verified DOI/title, not full documentary identity",
+    "quarantined_batch": "triage_mfc100b excluded from counts pending reconciliation of repeated evidence from unrelated DOIs"
+  },
+  "limitations": [
+    "Historical admitted publication 10.1016/j.biortech.2014.09.004 has no currently confirmed body; retained for further verification.",
+    "Two malformed /pdf DOI records and unresolved historical identities remain pending.",
+    "No automatic release for calibration. 15 newly extracted numeric rows retained for unit, area, load or source inconsistency.",
+    "Historical repository PSV and coverage.json not synchronized to current Library values."
+  ],
+  "queue_counts": {
+    "admission": 27,
+    "confirm": 15,
+    "gaps": 21,
+    "methods": 124,
+    "recover": 5402
+  },
+  "body_missing": 5632,
+  "open_route_no_body": 1062,
+  "editorial_alerts": 6,
+  "quality": {
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "database_csv_panel_unique_measurement_ids": 1179,
+    "new_duplicate_measurement_rows": 0,
+    "crosschecked_recent_metrics": 23,
+    "baseline_audit_verified": 22,
+    "baseline_audit_pending": 1,
+    "new_context_metrics_crosschecked": 51,
+    "new_context_pass": 36,
+    "new_context_hold": 15,
+    "new_measurements": 52
+  }
+}
