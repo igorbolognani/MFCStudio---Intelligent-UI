@@ -1,0 +1,81 @@
+{
+  "stage": 50,
+  "date": "2026-12-21",
+  "repository": "igorbolognani/MFCStudio---Intelligent-UI",
+  "branch": "main",
+  "denominator": 7599,
+  "coverage_before": {
+    "recovered_bodies": 1967,
+    "confirmed_identity": 1952,
+    "screened": 5500,
+    "methods": 444,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1179
+  },
+  "coverage_after": {
+    "recovered_bodies": 1967,
+    "confirmed_identity": 1952,
+    "screened": 5500,
+    "methods": 446,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1223
+  },
+  "changes": {
+    "methods_read": 2,
+    "new_F1_F6_admissions": 0,
+    "new_numeric_rows": 44,
+    "reviewed_papers": 4,
+    "full_method_documents": 2,
+    "methods_partial_due_missing_appendices": 1,
+    "version_boundary_holds": 1,
+    "screening_percent": 72.38,
+    "measurement_notes": "8 values from DOI 10.1039/d5sc00944h and 36 tabular values from DOI 10.21203/rs.3.rs-2959021/v1; all remain context-only. Two table values remain held for a text/table conflict."
+  },
+  "quality": {
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0,
+    "measurement_csv_rows": 1223,
+    "unique_measurement_ids": true,
+    "dashboard_rows": {
+      "publications": 7599,
+      "measurements": 1223
+    },
+    "panel_inline_javascript": "node --check passed"
+  },
+  "library_artifacts": {
+    "MFC-base-atualizada.sqlite": {
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "file_id": "file_00000000be6c81f49ff206d5ae6d8039",
+      "version": 30,
+      "size_bytes": 35590144,
+      "sha256": "8ac644ce2e3269d2620d6ac2b117059aa22ab0c5a3fd1c5c0f2197743b8bbfde"
+    },
+    "MFC-progresso.html": {
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "file_id": "file_00000000055c82439c615b0f4ac56b28",
+      "version": 32,
+      "size_bytes": 6214781,
+      "sha256": "404cc4af7c0fbf2e25753652f48ba96fd567199c280634f50f9d4240f7ac7586"
+    },
+    "MFC-medicoes-revisadas.csv": {
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "file_id": "file_000000002acc82108d6182ee7af94102",
+      "version": 15,
+      "size_bytes": 900081,
+      "sha256": "de0b3f8d14b48f1bde8c9818a2bef35608d81a269e2498fcef140fcd7a6413be"
+    },
+    "MFC-metodos-revisados-etapa50.csv": {
+      "library_file_id": "libfile_a9646fb638e881919f0edc16e35fa930",
+      "file_id": "file_00000000c68881f48b798ee767d2ad1d",
+      "version": 0,
+      "size_bytes": 3587,
+      "sha256": "cc47a39540cefb25162a90958559c7f655793efbb48e024ddcda2ea40201d598"
+    }
+  },
+  "decision_notes": [
+    "10.1039/d5sc00944h: methods complete from linked official PMC ESI; F1 candidate pending because feed identity/replenishment and ambient-air evidence are incomplete.",
+    "10.1002/cbic.70477: methods complete from linked official PMC ESI; no F1–F6 match; literal resistor text “150 kW” and “680 kW to 3 kW” retained without conversion.",
+    "10.21203/rs.3.rs-2959021/v1: main methods reviewed but not counted complete because version states Appendices A–C are unavailable; table data kept contextual and conflicts recorded.",
+    "10.1007/s11356-022-22467-1: Research Square preprint methods not transferred to the final journal DOI because formal version linkage is unverified."
+  ]
+}
