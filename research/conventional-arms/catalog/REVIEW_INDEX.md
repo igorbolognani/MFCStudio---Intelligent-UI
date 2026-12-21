@@ -1,4 +1,25 @@
-## Atualização da base consultável — 21 de dezembro de 2026, etapa 50
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 51
+
+O denominador permanece fixo em **7.599 publicações**. A triagem segue em **5.500/7.599 (72,38%)**. A revisão deste ciclo conferiu novamente os métodos de um candidato F6 já contado como leitura completa; por isso, o total de métodos permanece em 446. Nenhuma publicação foi admitida nesta etapa.
+
+| Etapa | Antes | Atual | Ganho |
+|---|---:|---:|---:|
+| Texto recuperado | 1.967 | 1.967 | +0 |
+| Identidade documental confirmada | 1.952 | 1.952 | +0 |
+| Triagem total | 5.500 | 5.500 | +0 |
+| Métodos completos | 446 | 446 | +0 |
+| Admissão F1–F6 | 60 | 60 | +0 |
+| Registros numéricos | 1.223 | 1.245 | +22 |
+
+**Revisão de admissão — DOI 10.1039/d4ra08808e.** O texto integral oficial da [Royal Society of Chemistry](https://pubs.rsc.org/en/content/articlehtml/2025/ra/d4ra08808e) descreve reator de dois domínios, 320 mL totais, Nafion 117, acetato de sódio a 0,4 g/L, carga externa de 1.000 Ω e troca das duas soluções quando a tensão cai abaixo de 100 mV. A regra F6 do catálogo exige dois domínios, ferricianeto, acetato, ânodo de feltro de carbono, cátodo de carbono sem catalisador e operação fed-batch. O estudo confirma os domínios, o acetato e o controle de feltro, mas alterna ferricianeto e ferrocianeto, não identifica o material do cátodo e não explicita a classificação fed-batch. A admissão permanece pendente; nenhum braço recebeu família F1–F6.
+
+**Dados e controle de qualidade.** Foram registradas 22 linhas rastreáveis: cinco densidades de potência, cinco densidades de corrente, dez resistências por EIS, uma tensão máxima e uma afirmação divergente na conclusão. Vinte linhas ficam como contexto e duas como retidas. A seção 3.4 informa **2,86 W/m²** para PPy–TiN/CS, enquanto a conclusão dá **2,44 W/m²** para esse mesmo braço. Os dois enunciados literais foram preservados sem média ou correção presumida. O total atual é 1.245 IDs numéricos únicos em 183 publicações.
+
+A base SQLite passou pela verificação de integridade e não tem violações de chave estrangeira. O painel reflete 7.599 publicações e 1.245 medições; o JavaScript embutido passou pela checagem de sintaxe. O recibo de aquisição do XML OA do PMC e seu hash anterior foram preservados; o XML não foi materializado localmente nesta etapa. A [auditoria dos 22 registros da etapa 51](MFC-admissao-revisada-etapa51.csv) e o [manifesto de sincronização da etapa 51](etapa51-library-sync.json) registram os valores, pendências, versões e hashes.
+
+---
+
+## Histórico da etapa 50 — 21 de dezembro de 2026
 
 O denominador permanece fixo em **7.599 publicações**. A triagem bibliográfica segue em **5.500/7.599 (72,38%)**, 940 acima da meta de 60%. Nesta etapa, quatro registros foram revisados documentalmente; dois métodos MFC foram lidos no suplemento oficial do editor e acrescentados à base.
 

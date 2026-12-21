@@ -1,0 +1,120 @@
+{
+  "stage": 51,
+  "date": "2026-12-21",
+  "repository": "igorbolognani/MFCStudio---Intelligent-UI",
+  "branch": "main",
+  "denominator": 7599,
+  "coverage_before": {
+    "recovered_bodies": 1967,
+    "confirmed_identity": 1952,
+    "screened": 5500,
+    "methods": 446,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1223
+  },
+  "coverage_after": {
+    "recovered_bodies": 1967,
+    "confirmed_identity": 1952,
+    "screened": 5500,
+    "methods": 446,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1245
+  },
+  "changes": {
+    "new_F1_F6_admissions": 0,
+    "new_numeric_rows": 22,
+    "context_rows": 20,
+    "held_rows": 2,
+    "reviewed_papers": 1,
+    "screening_percent": 72.38,
+    "measurement_breakdown": {
+      "power_density_values": 5,
+      "current_density_values": 5,
+      "EIS_solution_resistance_values": 5,
+      "EIS_charge_transfer_resistance_values": 5,
+      "maximum_voltage_values": 1,
+      "held_conflicting_conclusion_claims": 1
+    },
+    "decision": "F6 remains pending; no family assigned; two PPy–TiN/CS power-density claims held because the same paper gives 2.86 W/m² in §3.4 and 2.44 W/m² in the conclusion.",
+    "full_methods_documents_reviewed": 1,
+    "methods_count_delta": 0
+  },
+  "F6_reference": {
+    "liquid_domains": "2",
+    "acceptor": "ferricyanide",
+    "feed": "acetate",
+    "anode_form": "carbon_felt",
+    "cathode_active": "bare_carbon",
+    "feeding": "fed_batch"
+  },
+  "observed_and_unresolved": {
+    "confirmed": [
+      "two liquid domains",
+      "0.4 g/L sodium acetate",
+      "carbon-felt control anode",
+      "1 kΩ external load",
+      "both liquids replaced when voltage falls below 100 mV"
+    ],
+    "unresolved": [
+      "methods define 40 mM K3[Fe(CN)6] but later say potassium ferrocyanide",
+      "cathode electrode material and bare-carbon status not reported",
+      "load-triggered replacement does not explicitly establish fed-batch classification"
+    ]
+  },
+  "source": {
+    "doi": "10.1039/d4ra08808e",
+    "pmcid": "PMC11849041",
+    "publisher_url": "https://pubs.rsc.org/en/content/articlehtml/2025/ra/d4ra08808e",
+    "pmc_landing": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11849041/",
+    "previously_registered_PMC_OA_XML_sha256": "aa9112602699e3c84569b594a260854da9e296d409548b38342c34c3450af0ee",
+    "local_xml_materialized_this_pass": false
+  },
+  "quality": {
+    "sqlite_integrity": "ok",
+    "foreign_key_errors": 0,
+    "measurement_csv_rows": 1245,
+    "unique_measurement_ids": true,
+    "dashboard_rows": {
+      "publications": 7599,
+      "measurements": 1245
+    },
+    "panel_inline_javascript": "node --check passed"
+  },
+  "library_artifacts": {
+    "MFC-base-atualizada.sqlite": {
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "file_id": "file_000000005d9081f4ac601716e96115ad",
+      "version": 33,
+      "size_bytes": 35635200,
+      "sha256": "e373792b4defde5fda421b18ff658195abc6dd802acf12e2ddc00f297c46a7f9"
+    },
+    "MFC-progresso.html": {
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "file_id": "file_00000000f2b881f4b33d4db5fb5d840f",
+      "version": 34,
+      "size_bytes": 6236225,
+      "sha256": "f8005eb338cbc7acd1bd475b668f702f6b54a0d838ef9c6bb83221edee36f0ce"
+    },
+    "MFC-medicoes-revisadas.csv": {
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "file_id": "file_0000000052b4821084bb85b85cd34140",
+      "version": 16,
+      "size_bytes": 917198,
+      "sha256": "5b94eff918e8fa28111d6ba87492c52e43e61b54d24a1d0f9fbee9499e7f3c51"
+    },
+    "MFC-admissao-revisada-etapa51.csv": {
+      "library_file_id": "libfile_e62e362de1bc8191bbb7808eb44c6c28",
+      "file_id": "file_00000000db3c81f4a1ba1006455c2f05",
+      "version": 1,
+      "size_bytes": 11582,
+      "sha256": "ca8f6240144ac087d70851a02f8fc26b4375e3a155db61f43a095a3993f51aef"
+    },
+    "etapa51-resumo.json": {
+      "library_file_id": "libfile_19aceb3705188191b59e7ead53dc41d6",
+      "file_id": "file_0000000077888210ac444b44c007ba85",
+      "version": 1,
+      "size_bytes": 1034,
+      "sha256": "f96c01a0a24d9d11b4dbe25f41fe2ad88fa5f2a0e845b9faf16456dbed96dd25"
+    }
+  }
+}
