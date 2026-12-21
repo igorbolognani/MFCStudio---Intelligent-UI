@@ -1,19 +1,17 @@
-## Atualização da base consultável — 20 de dezembro de 2026, etapa 46
+## Atualização da base consultável — 21 de dezembro de 2026, etapa 47
 
-A base SQLite, o painel e o CSV da Biblioteca estão na etapa 46 (versões 26, 28 e 12). O denominador permanece fixo em **7.599 publicações**.
+A base SQLite, o painel e o CSV da Biblioteca estão na etapa 47 (versões 27, 29 e 13). O denominador permanece fixo em **7.599 publicações**.
 
-- **1.958** registros têm corpo de texto marcado na base; **1.943** têm identidade documental confirmada.
-- **1.975 triagens (25,99%)**; **1.939** delas com identidade confirmada e **36** triagens históricas ainda sem essa confirmação.
-- **390** leituras completas de métodos; **54** publicações admitidas em F1–F6.
-- A meta de 30% requer 2.280 triagens: faltam **305** pelo total bruto ou **341** usando somente triagens com identidade confirmada.
+- **1.961** registros têm corpo de texto marcado; **1.946** têm identidade documental confirmada.
+- **1.981 triagens (26,07%)**; **1.945** delas têm identidade confirmada e **36** triagens históricas ainda aguardam essa confirmação.
+- **431** leituras completas de métodos; **56** publicações admitidas em F1–F6.
+- Para 30% são necessárias 2.280 triagens: faltam **299** pelo total bruto ou **335** entre as triagens com identidade confirmada.
 
-Na etapa 46 houve +64 triagens, +7 identidades confirmadas, +99 métodos completos, +3 admissões e +13 medições contextualizadas (995 no CSV). Dois novos corpos foram arquivados com fonte e hash; um preprint CC BY foi confirmado e mantido identificado como preprint, sem ser tratado como a versão final.
+A etapa 47 recuperou e confirmou três corpos, acrescentou seis triagens, 41 leituras completas de métodos e duas admissões. O total do CSV passou de 995 para **1.127 medições**. Duas publicações tiveram o texto integral conferido em versões institucionais ou universitárias; os registros mantêm fonte, versão e hash.
 
-A auditoria de qualidade guardada na SQLite contém 50 casos: 34 aprovados, 15 pendentes e um resultado contextual sem família. Dois dados foram ligados ao braço L114-CB; uma densidade de corrente continua sem vínculo por falta de denominador documentado. Uma tensão de 0,71 V do grupo com nanobolhas foi incorporada como contexto, sem família ou braço F1–F6.
+A revisão de qualidade tratou **93 candidatos de medição**: confirmou condição e base para **82**, manteve **11** sem denominador demonstrável e preservou faixas e resultados não escalares como texto. A base também registra duplicações suprimidas, conflito entre localizadores e divergências de fonte sem escolher um valor por inferência. Os registros continuam em contexto e não foram liberados automaticamente para calibração.
 
-Dois PDFs Elsevier encontrados em páginas de grupos universitários não tinham licença aberta ou acordo de hospedagem documentado; não foram promovidos a corpos confirmados nesta rodada. A revisão não altera os gates científicos nem preenche valores por inferência.
-
-**Fonte de verdade: os três arquivos atuais da Biblioteca.** Os PSV e o coverage.json versionados abaixo ainda são um snapshot anterior do repositório; esses números históricos não devem ser somados aos números atuais da Biblioteca. O [delta auditável da etapa 46](etapa46-library-sync.json) registra a atualização e as ressalvas.
+**Fonte de verdade: os três arquivos atuais da Biblioteca.** Os PSV e o coverage.json versionados abaixo ainda são um snapshot anterior do repositório; esses números históricos não devem ser somados aos números atuais. O [delta auditável da etapa 47](etapa47-library-sync.json) registra atualização, hashes e ressalvas.
 
 ## Snapshot anterior do repositório — 18 de dezembro de 2026
 
@@ -46,11 +44,11 @@ No [controle de Pt/C](https://doi.org/10.3389/fchem.2023.1273161), a Tabela 1 da
 
 Em [Ul et al.](https://doi.org/10.1002/jctb.7357), a Tabela 3 informa 7,0 mA e 480 mW para a escova de carbono. Se o máximo de corrente ocorrer com o resistor de 10 Ω do método, a potência calculada é (0,007 A)² × 10 Ω = 0,00049 W = 0,49 mW. A fonte continua registrada com sua unidade. A revisão deve verificar a escala e se os picos pertencem à mesma condição.
 
-## Próximas filas — fonte SQLite da etapa 46
+## Próximas filas — fonte SQLite da etapa 47
 
-Há **5.641 publicações sem corpo de texto marcado**; **1.071** têm uma rota aberta indicada, que ainda precisa entregar um arquivo verificável. A fila priorizada contém 5.633 tentativas de recuperação, 15 confirmações de corpo/identidade, 3 primeiras triagens, 141 leituras completas de métodos, 37 verificações de admissão e 15 lacunas de dados.
+Há **5.638 publicações sem corpo de texto marcado**; **1.068** têm rota aberta indicada, ainda sem arquivo verificável. A fila priorizada contém 5.630 recuperações, 15 confirmações de identidade/corpo, 135 leituras completas de métodos, 36 verificações de admissão e 17 lacunas de dados.
 
-Quatro publicações com identidade confirmada ainda aguardam a primeira triagem. Trinta e seis triagens anteriores continuam sem identidade documental confirmada. A prioridade de 30% segue em 305 triagens brutas ou 341 triagens estritamente confirmadas.
+Não há publicação com corpo e identidade já confirmados esperando triagem inicial. As 36 triagens históricas sem identidade continuam visíveis em fila própria. A meta de 30% está a 299 triagens brutas ou 335 triagens confirmadas.
 
 ## Reutilização dos dados
 
