@@ -1,0 +1,135 @@
+{
+  "stage": 49,
+  "verified_at": "2026-12-21",
+  "denominator": 7599,
+  "before": [
+    7599,
+    1967,
+    1952,
+    2463,
+    444,
+    60
+  ],
+  "after": [
+    7599,
+    1967,
+    1952,
+    5500,
+    444,
+    60
+  ],
+  "added_screenings": 3037,
+  "screening_percent": 72.38,
+  "target_60_percent": 4560,
+  "remaining_to_60_percent": 0,
+  "six_pubmed_batches": [
+    {
+      "applied": 507,
+      "batch": "lot1",
+      "decisions": 521,
+      "queue": 521
+    },
+    {
+      "applied": 507,
+      "batch": "lot2",
+      "decisions": 521,
+      "queue": 521
+    },
+    {
+      "applied": 505,
+      "batch": "lot3",
+      "decisions": 520,
+      "queue": 521
+    },
+    {
+      "applied": 505,
+      "batch": "lot4",
+      "decisions": 520,
+      "queue": 520
+    },
+    {
+      "applied": 506,
+      "batch": "lot5",
+      "decisions": 520,
+      "queue": 520
+    },
+    {
+      "applied": 507,
+      "batch": "lot6",
+      "decisions": 520,
+      "queue": 520
+    }
+  ],
+  "batch_rows": 3123,
+  "unique_queue_keys": 3123,
+  "applied_records": 3037,
+  "held_records": 86,
+  "hold_reasons": {
+    "abstract_or_type_missing": 8,
+    "doi_unconfirmed": 75,
+    "no_decision_or_source_record": 1,
+    "title_mismatch": 2
+  },
+  "applied_screening_decisions": {
+    "pending": 2758,
+    "excluded": 279
+  },
+  "documentary_stage": {
+    "full_text_bodies": 1967,
+    "identity_confirmed": 1952,
+    "complete_methods": 444,
+    "admitted_F1_F6": 60,
+    "measurement_rows": 1179,
+    "new_measurement_rows": 0
+  },
+  "quality": {
+    "sqlite_integrity": "ok",
+    "foreign_key_violations": 0,
+    "duplicate_queue_keys": 0,
+    "duplicate_applied_dois": 0,
+    "verified_abstract_records": 3035,
+    "explicit_type_without_abstract": 2,
+    "retracted_records_flagged": 3,
+    "measurement_csv_rows": 1179,
+    "triage_csv_rows": 3123,
+    "triage_csv_applied": 3037,
+    "dashboard_publications": 7599,
+    "dashboard_measurement_rows": 1179
+  },
+  "library_files": [
+    {
+      "name": "MFC-base-atualizada.sqlite",
+      "library_file_id": "libfile_73f427372f9c8191abc2ae17c2c60b93",
+      "version": 29,
+      "size_bytes": 35504128,
+      "sha256": "3e45221044c22032e8eeb2925441f6f09929e5c10f718bcfeb903906d14c2168"
+    },
+    {
+      "name": "MFC-progresso.html",
+      "library_file_id": "libfile_35f34f6f640c819181bf927cb197d3c6",
+      "version": 31,
+      "size_bytes": 6179079,
+      "sha256": "c75c55603d6833b452b074f8d03d0b4c1725b6b53daa92f8619a696ddf0f3163"
+    },
+    {
+      "name": "MFC-medicoes-revisadas.csv",
+      "library_file_id": "libfile_43a1c2cd7d4c81919b8abc2a7439f254",
+      "version": 14,
+      "size_bytes": 877083,
+      "sha256": "e64a2cab831c9ae89854b296ca2eb059aca09dc95db64a066d5ed9b8fd92b9ba"
+    },
+    {
+      "name": "MFC-triagem-bibliografica-etapa49.csv",
+      "library_file_id": "libfile_f4243bb1bc4c81918886e5c0a39d84ee",
+      "version": 0,
+      "size_bytes": 2233948,
+      "sha256": "01e3a5db6257ec1c68ff84268854819b79e9a2f07d241e6cb964a938309d495f"
+    }
+  ],
+  "methodology": "Each counted record has a PubMed PMID and title match, DOI confirmed in its PubMed record, and an individual abstract or explicit non-primary document type. HTML entities are decoded before title comparison. No abstract-only row is promoted to full-text confirmation, complete methods, admission or numeric extraction.",
+  "limitations": [
+    "86 queue rows remain outside the screened total: unresolved DOI, missing abstract/type, title divergence or missing PubMed decision/source record.",
+    "This batch added bibliographic screening only; full-text recovery, complete methods, F1–F6 admission and measurements did not increase.",
+    "The measurements CSV remains at Library version 14 because no new method-derived numeric record was added; a separate Stage 49 bibliography CSV was created."
+  ]
+}
